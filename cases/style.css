@@ -155,3 +155,45 @@ footer{position:static;height:auto;box-shadow:none;background:#1a1a16;color:#fff
 .intro .tags{margin-bottom:16px}
 
 .acts .btn-o{flex:1 1 100%;max-width:100%}
+
+/* --- блоки подробной страницы кейса; список не затрагивают --- */
+.extra{padding-bottom:70px;display:flex;flex-direction:column;gap:40px}
+.block{background:#f6f6f6;border-radius:30px;padding:40px}
+.block h2{font-size:32px;line-height:1.2;font-weight:600;margin:0 0 24px}
+.block p{font-size:20px;line-height:1.4;margin:0 0 14px}
+.block p:last-child{margin-bottom:0}
+.block .more{display:inline-block;margin-top:10px;font-size:18px;font-weight:600;color:#044ef4}
+.block .more:hover{text-decoration:underline}
+.block .note{font-size:16px;color:#555;margin:0 0 22px}
+.equip{display:grid;grid-template-columns:1fr 1fr;gap:16px 28px;list-style:none;padding:0;margin:0}
+.equip li{position:relative;padding:14px 16px 14px 22px;background:#fff;font-size:18px;font-weight:600;line-height:1.35;border-left:3px solid #ffec00}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.shots figure{margin:0}
+.shots img{width:100%;height:280px;object-fit:cover;border-radius:16px;cursor:zoom-in;background:#ddd}
+.shots figcaption{margin-top:10px;font-size:15px;color:#555;font-weight:400}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:16px;list-style:none;padding:0;margin:0 0 8px;counter-reset:st}
+.steps li{background:#fff;padding:24px;counter-increment:st}
+.steps li:before{content:counter(st);display:block;width:36px;height:36px;background:#ffec00;color:#000;font-size:18px;font-weight:700;line-height:36px;text-align:center;margin-bottom:12px}
+.steps h3{font-size:20px;font-weight:600;margin:0 0 8px}
+.steps p{font-size:17px;margin:0;font-weight:300}
+.faq-i{border-bottom:1px solid #e1e4ea;background:#fff}
+.faq-i:first-of-type{border-top:1px solid #e1e4ea}
+.faq-i summary{list-style:none;cursor:pointer;font-size:20px;font-weight:600;padding:18px 50px 18px 20px;position:relative}
+.faq-i summary::-webkit-details-marker{display:none}
+.faq-i summary i{position:absolute;right:16px;top:14px;width:28px;height:28px;border:1px solid #ccc;border-radius:50%;font-style:normal;text-align:center;line-height:25px;font-size:20px;color:#044ef4;font-weight:400}
+.faq-i[open] summary i{transform:rotate(45deg)}
+.faq-a{font-size:18px;line-height:1.45;padding:0 20px 18px;max-width:900px;font-weight:300}
+@media(max-width:980px){
+ .shots{grid-template-columns:1fr}
+ .shots img{height:auto;aspect-ratio:3/2}
+ .steps{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ .extra{padding-bottom:50px;gap:24px}
+ .block{padding:20px;border-radius:24px}
+ .block h2{font-size:24px;margin-bottom:16px}
+ .block p,.faq-a{font-size:17px}
+ .equip{grid-template-columns:1fr}
+ .equip li{font-size:16px}
+ .faq-i summary{font-size:17px;padding:16px 44px 16px 16px}
+}
