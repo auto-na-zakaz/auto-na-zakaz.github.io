@@ -1,0 +1,157 @@
+@import url('https://static.tildacdn.com/css/fonts-tildasans.css');
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'TildaSans',Arial,sans-serif;color:#000;background:#fff;font-size:16px;line-height:1.55;font-weight:300;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.mock{background:#ffec00;color:#000;font-size:13px;font-weight:600;text-align:center;padding:6px 12px;line-height:1.3}
+/* header: T228, высота 80, фон #1a1a16 */
+header{position:sticky;top:0;z-index:50;background:#1a1a16;height:80px;box-shadow:0 1px 3px rgba(0,0,0,.4)}
+.hd{height:80px;display:flex;align-items:center;gap:0;padding:0 40px}
+.hd .logo img{width:150px;height:auto}
+nav{flex:1;display:flex;justify-content:center}
+nav ul{list-style:none;margin:0;padding:0;display:flex}
+nav li{position:relative;padding:0 15px}
+nav li>a,nav li>button{font:600 14px/16px 'TildaSans',Arial,sans-serif;text-transform:uppercase;color:#fff;background:none;border:0;cursor:pointer;padding:26px 0;display:block;white-space:nowrap}
+nav li>button:after{content:"";display:inline-block;margin-left:6px;border:4px solid transparent;border-top-color:#fff;border-bottom:0;vertical-align:middle}
+nav li:hover>a,nav li:hover>button{color:#ffec00}
+.dd{display:none;position:absolute;left:0;top:70px;background:#fff;min-width:230px;padding:10px 0;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+nav li:hover .dd,nav li.open .dd{display:block}
+.dd a{display:block;padding:8px 22px;font-size:15px;font-weight:400;color:#000;white-space:nowrap}
+.dd a:hover{color:#044ef4}
+.dd a.new:after{content:"новое";margin-left:8px;font-size:11px;font-weight:600;background:#ffec00;padding:1px 6px;text-transform:uppercase}
+.dd a.cur{color:#044ef4;font-weight:600}
+.phone{font-size:22px;font-weight:600;color:#ffec00;margin:0 40px 0 10px;white-space:nowrap}
+.btn-red{display:inline-block;background:#ff0000;color:#fff;font:600 14px/19.6px 'TildaSans',Arial,sans-serif;text-transform:uppercase;padding:10.2px 30px;transition:background .2s;white-space:nowrap}
+.btn-red:hover{background:#0fa30a}
+.burger{display:none;width:30px;height:24px;background:none;border:0;padding:0;cursor:pointer;position:relative;margin-left:auto}
+.burger i,.burger:before,.burger:after{content:"";position:absolute;left:0;width:100%;height:3px;background:#ffec00}
+.burger:before{top:2px}.burger i{top:10px}.burger:after{top:18px}
+/* breadcrumbs: T758 */
+.crumbs{max-width:1200px;margin:0 auto;padding:30px 60px 0;font-size:16px;font-weight:400}
+.crumbs a{color:#000}.crumbs a:hover{color:#044ef4}
+.crumbs span{color:#044ef4}
+.crumbs i{font-style:normal;margin:0 10px;color:#000}
+/* title */
+.wrap{max-width:1200px;margin:0 auto;padding:0 60px}
+.intro{padding-top:60px;padding-bottom:20px}
+h1{font-size:42px;line-height:1.23;font-weight:600;margin:0 0 20px;max-width:900px}
+.lead{font-size:20px;line-height:1.4;font-weight:300;margin:0;max-width:800px}
+/* case cards: серая карточка #f6f6f6, радиус 30, отступ 40 как в отзывах T1186 */
+.cases{padding-top:30px;padding-bottom:70px;display:flex;flex-direction:column;gap:40px}
+.case{background:#f6f6f6;border-radius:30px;padding:40px;display:grid;grid-template-columns:420px 1fr;gap:50px}
+.gal .main{position:relative;border-radius:20px;overflow:hidden;background:#ddd;aspect-ratio:3/4;cursor:zoom-in}
+.gal .main img{width:100%;height:100%;object-fit:cover}
+.gal .zoom{position:absolute;right:12px;bottom:12px;background:rgba(26,26,22,.8);color:#fff;font-size:12px;font-weight:600;padding:5px 10px;border-radius:20px;pointer-events:none}
+.thumbs{display:flex;gap:10px;margin-top:10px}
+.thumbs button{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;width:84px;height:84px;cursor:pointer;background:none;opacity:.7}
+.thumbs button.on{border-color:#044ef4;opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tag{background:#fff;border-radius:20px;padding:3px 14px;font-size:14px;font-weight:600;color:#044ef4}
+.case h2{font-size:34px;line-height:1.2;font-weight:600;margin:0 0 22px}
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 20px;margin:0 0 24px;padding:0}
+.specs div{border-left:3px solid #ffec00;padding-left:12px}
+.specs dt{font-size:14px;color:#808080;font-weight:400}
+.specs dd{margin:0;font-size:18px;font-weight:600}
+.case p{font-size:20px;line-height:1.4;margin:0 0 14px}
+.price{display:flex;align-items:baseline;gap:14px;margin:22px 0 26px;flex-wrap:wrap}
+.price small{font-size:16px;color:#808080;font-weight:400}
+.price b{font-size:40px;font-weight:700;line-height:1}
+.acts{display:flex;gap:14px;flex-wrap:wrap}
+.btn-y{display:inline-flex;align-items:center;justify-content:center;background:#ffec00;color:#000;font:600 19px/1 'TildaSans',Arial,sans-serif;height:50px;padding:0 28px;transition:background .2s;gap:10px}
+.btn-y:hover{background:#0fa30a;color:#fff}
+.btn-o{display:inline-flex;align-items:center;justify-content:center;border:2px solid #000;color:#000;font:600 16px/1 'TildaSans',Arial,sans-serif;height:50px;padding:0 24px;text-transform:uppercase}
+.btn-o:hover{border-color:#044ef4;color:#044ef4}
+/* telegram block */
+.tg{background:#044ef4;color:#fff}
+.tg .wrap{display:flex;align-items:center;justify-content:space-between;gap:40px;padding-top:60px;padding-bottom:60px}
+.tg h2{font-size:38px;line-height:1.2;font-weight:600;margin:0 0 12px}
+.tg p{font-size:20px;line-height:1.4;margin:0;max-width:640px}
+.tg .ico{width:64px;height:64px;border-radius:50%;background:#fff;padding:0;margin-bottom:18px}
+.tg .btn-y{flex:none;font-size:19px}
+/* contacts (rec590471131) */
+.contacts{background:#1a1a16;color:#fff}
+.contacts .wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;padding-top:60px;padding-bottom:60px;max-width:1280px}
+.contacts h3{font-size:42px;font-weight:600;text-transform:uppercase;margin:0 0 30px;position:relative;padding-top:24px}
+.contacts h3:before{content:"";position:absolute;left:0;top:0;width:42px;height:5px;background:#fff}
+.contacts .req{font-size:15px;font-weight:600;line-height:1.7}
+.contacts .col2{display:grid;grid-template-columns:1fr 1fr;gap:30px;font-size:16px;line-height:1.5}
+.contacts .col2 b{display:block;margin-bottom:8px}
+.contacts a{color:#fff;font-weight:600}
+.contacts a:hover{color:#ffec00}
+/* footer (Zero rec2129678911) */
+footer{position:static;height:auto;box-shadow:none;background:#1a1a16;color:#fff;border-top:1px solid #333}
+.ft{max-width:1280px;margin:0 auto;padding:60px 60px 40px;display:grid;grid-template-columns:repeat(6,auto);gap:30px;justify-content:space-between}
+.ft h4{margin:0 0 18px;font-size:16px;font-weight:600}
+.ft a,.ft span{display:block;font-size:13px;font-weight:300;line-height:1;margin-bottom:14px;color:#fff}
+.ft a:hover{color:#ffec00}
+.fb{max-width:1280px;margin:0 auto;padding:30px 60px 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:12px;font-weight:300;text-align:center;line-height:1.8}
+.fb img.fl{width:110px;height:auto}
+.fb .tgi{width:50px;height:50px;border-radius:50%;background:#fff}
+/* lightbox */
+.lb{display:none;position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.9);align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-height:92vh;max-width:92vw;object-fit:contain}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:44px;cursor:pointer;padding:10px 18px}
+.lb .x{top:10px;right:14px}.lb .p{left:10px;top:50%}.lb .n{right:10px;top:50%}
+@media(max-width:1100px){
+ .hd{padding:0 20px}.phone{margin:0 20px 0 0;font-size:18px}
+ nav li{padding:0 9px}
+}
+@media(max-width:980px){
+ nav,.phone,.hd>.btn-red{display:none}
+ .burger{display:block}
+ header.menu-open nav{display:block;position:absolute;top:80px;left:0;right:0;background:#1a1a16;padding:10px 20px 20px}
+ header.menu-open nav ul{flex-direction:column}
+ header.menu-open nav li{padding:0;border-bottom:1px solid #333}
+ header.menu-open .dd{position:static;background:none;box-shadow:none;padding:0 0 10px}
+ header.menu-open .dd a{color:#fff;padding:6px 10px}
+ header.menu-open .phone{display:block;margin:14px 0 0}
+ .case{grid-template-columns:1fr;gap:30px;padding:30px}
+ .gal{max-width:420px}
+ .tg .wrap{flex-direction:column;align-items:flex-start}
+ .contacts .wrap{grid-template-columns:1fr}
+ .ft{grid-template-columns:repeat(3,auto)}
+}
+@media(max-width:640px){
+ .crumbs{padding:20px 20px 0;font-size:14px}
+ .wrap{padding:0 20px}
+ .intro{padding-top:30px;padding-bottom:10px}
+ h1{font-size:28px}.lead{font-size:17px}
+ .cases{gap:24px;padding-bottom:50px}
+ .case{padding:20px;border-radius:24px}
+ .gal{max-width:none}
+ .case h2{font-size:26px}
+ .specs{grid-template-columns:1fr}
+ .case p{font-size:17px}
+ .price b{font-size:34px}
+ .acts>*{width:100%}
+ .tg h2{font-size:28px}.tg p{font-size:17px}
+ .tg .btn-y{width:100%}
+ .tg .wrap{padding-top:40px;padding-bottom:40px}
+ .contacts h3{font-size:30px}
+ .contacts .col2{grid-template-columns:1fr}
+ .ft{grid-template-columns:repeat(2,1fr);padding:40px 20px 20px}
+ .fb{flex-direction:column;padding:20px}
+}
+/* ссылка с заголовка карточки */
+.case h2 a{color:inherit}
+.case h2 a:hover{color:#044ef4}
+/* кнопка «Подробнее» на списке и «Назад» на странице кейса */
+.back{display:inline-block;margin-top:18px;font-size:16px;font-weight:600;color:#044ef4}
+.back:hover{text-decoration:underline}
+.acts .btn-red{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 24px;line-height:1}
+/* страница отдельного кейса: чуть шире галерея */
+.page-case{padding-top:0;padding-bottom:70px}
+.page-case .case{grid-template-columns:480px 1fr}
+@media(max-width:980px){
+ .page-case .case{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ .page-case{padding-bottom:50px}
+}
+
+.intro .tags{margin-bottom:16px}
+
+.acts .btn-o{flex:1 1 100%;max-width:100%}
