@@ -540,7 +540,7 @@ button, input {
 }
 
 .hv-slide-tab.is-active .hv-slide-tab__bar {
-  animation: hvProgress 7s linear forwards;
+  animation: hvProgress 7.5s linear forwards;
 }
 
 @keyframes hvProgress {

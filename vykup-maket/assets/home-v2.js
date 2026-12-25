@@ -181,11 +181,13 @@
         if (!vid.getAttribute('src') && vid.dataset.videoSrc) vid.src = vid.dataset.videoSrc;
         if (vid.getAttribute('src')) {
           vid.muted = true;
+          try { if (vid.readyState >= 1) vid.currentTime = 0; } catch (e) {}
           const p = vid.play();
           if (p && p.catch) p.catch(() => {});
         }
       } else if (vid.getAttribute('src')) {
         vid.pause();
+        try { if (vid.readyState >= 1) vid.currentTime = 0; } catch (e) {}
       }
     });
     tabEls.forEach((tab, i) => {
@@ -197,7 +199,7 @@
     });
     updateHeroSlideCopy(activeSlide);
     clearInterval(slideTimer);
-    slideTimer = setInterval(() => setHeroSlide(activeSlide + 1), 7000);
+    slideTimer = setInterval(() => setHeroSlide(activeSlide + 1), 7500);
   }
 
   slideEls.forEach((el, i) => {
