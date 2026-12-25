@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/img/logo.png" type="image/png">
   <link rel="stylesheet" href="assets/home-v2.css?v=bmw13">
-  <link rel="stylesheet" href="assets/inner-v2.css?v=bmw13">
+  <link rel="stylesheet" href="assets/inner-v2.css?v=bmw14">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -183,53 +183,61 @@
         <img src="assets/img/hero-garage.jpg" alt="">
       </div>
       <div class="hv-wrap hv-inner-hero__wrap">
-        <nav class="hv-breadcrumbs" aria-label="Хлебные крошки">
-          <a href="index.html">Главная</a>
-          <span class="hv-breadcrumbs__sep">/</span>
-          <a href="uslugi.html">Услуги</a>
-          <span class="hv-breadcrumbs__sep">/</span>
-          <span class="hv-breadcrumbs__current">Срочный выкуп авто за 1 час</span>
-        </nav>
+        <div class="hv-service-hero__grid">
+          <div class="hv-service-hero__copy">
+            <nav class="hv-breadcrumbs" aria-label="Хлебные крошки">
+              <a href="index.html">Главная</a>
+              <span class="hv-breadcrumbs__sep">/</span>
+              <a href="uslugi.html">Услуги</a>
+              <span class="hv-breadcrumbs__sep">/</span>
+              <span class="hv-breadcrumbs__current">Срочный выкуп авто за 1 час</span>
+            </nav>
 
-        <div class="hv-inner-hero__eyebrow">
-          <span class="hv-live-dot" aria-hidden="true"></span>
-          <span data-city-eta-short>Выезд по МСК и МО — 30–60 мин</span>
-        </div>
+            <div class="hv-inner-hero__eyebrow">
+              <span class="hv-live-dot" aria-hidden="true"></span>
+              <span data-city-eta-short>Выезд по МСК и МО — 30–60 мин</span>
+            </div>
 
-        <h1 class="hv-inner-hero__title">Срочный выкуп авто в <span data-city-prep>Москве и МО</span> <em>за 1 час</em></h1>
-        <p class="hv-inner-hero__lead">Выкупаем автомобили в собственный автосалон до 95% рыночной цены. Называем честную вилку за 5 минут по фото, приезжаем с толщиномером бесплатно и выплачиваем всю сумму по официальному ДКП до передачи ключей.</p>
+            <h1 class="hv-inner-hero__title">Срочный выкуп авто в <span data-city-prep>Москве и МО</span> <em>за 1 час</em></h1>
+            <p class="hv-inner-hero__lead">Выкупаем автомобили в собственный автосалон до 95% рыночной цены. Называем честную вилку за 5 минут по фото, приезжаем с толщиномером бесплатно и выплачиваем всю сумму по официальному ДКП до передачи ключей.</p>
 
-        <div class="hv-usp-row">
-          <div class="hv-usp-card">
-            <div class="hv-usp-card__val hv-num">До 95%</div>
-            <div class="hv-usp-card__lbl">от реальной рыночной цены Авто.ру и Авито</div>
+            <div class="hv-usp-row">
+              <div class="hv-usp-card">
+                <div class="hv-usp-card__val hv-num">До 95%</div>
+                <div class="hv-usp-card__lbl">от реальной рыночной цены Авто.ру и Авито</div>
+              </div>
+              <div class="hv-usp-card">
+                <div class="hv-usp-card__val hv-num">45–60 мин</div>
+                <div class="hv-usp-card__lbl">от приезда оценщика до зачисления денег</div>
+              </div>
+              <div class="hv-usp-card">
+                <div class="hv-usp-card__val hv-num">0 ₽</div>
+                <div class="hv-usp-card__lbl">выезд, диагностика и оформление ДКП</div>
+              </div>
+              <div class="hv-usp-card">
+                <div class="hv-usp-card__val">До ключей</div>
+                <div class="hv-usp-card__lbl">полная выплата на карту, СБП или наличными</div>
+              </div>
+            </div>
           </div>
-          <div class="hv-usp-card">
-            <div class="hv-usp-card__val hv-num">45–60 мин</div>
-            <div class="hv-usp-card__lbl">от приезда оценщика до зачисления денег</div>
-          </div>
-          <div class="hv-usp-card">
-            <div class="hv-usp-card__val hv-num">0 ₽</div>
-            <div class="hv-usp-card__lbl">выезд, диагностика и оформление ДКП</div>
-          </div>
-          <div class="hv-usp-card">
-            <div class="hv-usp-card__val">До ключей</div>
-            <div class="hv-usp-card__lbl">полная выплата на карту, СБП или наличными</div>
-          </div>
-        </div>
 
-        <div class="hv-express">
-          <form class="hv-express__form" data-express-form>
-            <input type="text" class="hv-input" name="car" placeholder="Марка и модель (например, BMW X5)" required aria-label="Марка и модель">
-            <input type="number" class="hv-input hv-num" name="year" min="2000" max="2026" placeholder="Год" aria-label="Год выпуска">
-            <input type="tel" class="hv-input hv-num" name="phone" placeholder="+7 (___) ___-__-__" required aria-label="Телефон">
-            <button type="submit" class="hv-btn hv-btn--primary hv-express__submit">Узнать цену →</button>
-          </form>
-          <div class="hv-express__foot">
-            <span>Точная вилка за 5 минут · Без навязывания и скрытых вычетов</span>
-            <span>Или звоните: <a href="tel:+78003025921" class="hv-num" data-city-phone style="color:var(--accent);font-weight:700">8 (800) 302-59-21</a></span>
+          <div class="hv-express hv-express--card">
+            <div class="hv-express__card-head">
+              <h2 class="hv-express__card-title">Узнайте цену выкупа за 5 минут</h2>
+              <p class="hv-express__card-sub">Бесплатно и ни к чему не обязывает</p>
+            </div>
+            <form class="hv-express__form" data-express-form>
+              <input type="text" class="hv-input" name="car" placeholder="Марка и модель (например, BMW X5)" required aria-label="Марка и модель">
+              <input type="number" class="hv-input hv-num" name="year" min="2000" max="2026" placeholder="Год" aria-label="Год выпуска">
+              <input type="tel" class="hv-input hv-num" name="phone" placeholder="+7 (___) ___-__-__" required aria-label="Телефон">
+              <button type="submit" class="hv-btn hv-btn--primary hv-express__submit">Узнать цену →</button>
+            </form>
+            <div class="hv-express__foot">
+              <span>Точная вилка за 5 минут · Без навязывания и скрытых вычетов</span>
+              <span>Или звоните: <a href="tel:+78003025921" class="hv-num" data-city-phone style="color:var(--accent);font-weight:700">8 (800) 302-59-21</a></span>
+            </div>
+            <div class="hv-express__msg" data-express-msg role="status" aria-live="polite"></div>
           </div>
-          <div class="hv-express__msg" data-express-msg role="status" aria-live="polite"></div>
         </div>
       </div>
     </section>

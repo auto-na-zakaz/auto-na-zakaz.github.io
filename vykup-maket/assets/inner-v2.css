@@ -967,3 +967,101 @@ html, body {
     padding: 18px;
   }
 }
+
+
+/* ---------- Страница услуги: hero в 2 колонки, вертикальная карточка формы справа ---------- */
+.hv-service-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 400px;
+  gap: 40px;
+  align-items: center;
+}
+
+.hv-service-hero__copy {
+  min-width: 0;
+}
+
+.hv-service-hero__copy .hv-inner-hero__title {
+  font-size: clamp(32px, 3.4vw, 46px);
+}
+
+.hv-service-hero__copy .hv-usp-row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 0;
+}
+
+.hv-express--card {
+  padding: 26px 24px 20px;
+  border-radius: var(--radius-xl);
+  background: rgba(16, 18, 25, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.hv-express__card-head {
+  margin-bottom: 16px;
+}
+
+.hv-express__card-title {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.hv-express__card-sub {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.hv-express--card .hv-express__form {
+  grid-template-columns: minmax(0, 1fr) 104px;
+  gap: 10px;
+}
+
+.hv-express--card .hv-express__form input[name="phone"],
+.hv-express--card .hv-express__submit {
+  grid-column: 1 / -1;
+}
+
+.hv-express--card .hv-express__submit {
+  width: 100%;
+  height: 52px;
+  font-size: 15px;
+}
+
+.hv-express--card .hv-express__foot {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 12px 2px 0;
+  font-size: 12.5px;
+}
+
+@media (max-width: 960px) {
+  .hv-service-hero__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .hv-express--card {
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hv-express--card {
+    max-width: none;
+    padding: 18px 14px 14px;
+  }
+  .hv-express__card-title {
+    font-size: 19px;
+  }
+}
+
+
+/* Вертикальная карточка формы услуги: все поля в один столбец, чтобы плейсхолдеры читались целиком */
+.hv-express--card .hv-express__form {
+  grid-template-columns: minmax(0, 1fr);
+}

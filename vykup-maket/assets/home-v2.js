@@ -590,4 +590,102 @@
 
   /* Init City */
   applyCity(getInitialCity());
+
+  /* ---------- 11. Mobile homepage: section scroll-snap + swipe carousels ---------- */
+  (function initMobileSnap() {
+    const root = document.documentElement;
+    if (!root.classList.contains('hv-snap-home')) return;
+    const mq = window.matchMedia('(max-width: 768px)');
+
+    // FAQ (reviews) + FAQ block: split into its own snap screen on mobile only
+    const reviewsSection = document.querySelector('[data-wp-block="acf/reviews-faq"]');
+    let faqSection = null;
+    if (reviewsSection) {
+      const faqWrap = reviewsSection.querySelector('.hv-faq');
+      const faqBlock = faqWrap ? faqWrap.parentElement : null;
+      if (faqBlock && faqBlock !== reviewsSection) {
+        faqSection = document.createElement('section');
+        faqSection.className = 'hv-section hv-section--tone-mid hv-faq-section';
+        faqSection.setAttribute('data-wp-block', 'acf/faq');
+        faqSection.setAttribute('data-snap-faq', '');
+        const inner = document.createElement('div');
+        inner.className = 'hv-wrap';
+        faqSection.appendChild(inner);
+        faqSection._faqBlock = faqBlock;
+        faqSection._faqHome = faqBlock.parentElement;
+        faqSection._inner = inner;
+        reviewsSection.parentElement.insertBefore(faqSection, reviewsSection.nextSibling);
+      }
+    }
+
+    const carousels = [
+      { sel: '[data-wp-block="acf/video-stories"] .hv-stories-track', hint: 'листайте' },
+      { sel: '.hv-bento', hint: 'листайте услуги' },
+      { sel: '.hv-cases-grid', hint: 'листайте кейсы' },
+      { sel: '.hv-steps', hint: 'листайте этапы' },
+      { sel: '.hv-reviews-grid', hint: 'листайте отзывы' }
+    ];
+    const built = [];
+
+    carousels.forEach(cfg => {
+      const track = document.querySelector(cfg.sel);
+      if (!track) return;
+      track.classList.add('hv-snap-car');
+      const items = Array.from(track.children);
+      const ind = document.createElement('div');
+      ind.className = 'hv-snap-ind';
+      ind.setAttribute('aria-hidden', 'true');
+      ind.innerHTML = items.map((_, i) => '<span class="hv-snap-ind__dot' + (i === 0 ? ' is-active' : '') + '"></span>').join('') +
+        '<span class="hv-snap-ind__count hv-num">1 / ' + items.length + '</span>' +
+        '<span class="hv-snap-ind__hint">· ' + cfg.hint + ' →</span>';
+      track.insertAdjacentElement('afterend', ind);
+      const dots = Array.from(ind.querySelectorAll('.hv-snap-ind__dot'));
+      const count = ind.querySelector('.hv-snap-ind__count');
+      const update = () => {
+        const left = track.scrollLeft;
+        let best = 0, bestDist = Infinity;
+        items.forEach((it, i) => {
+          const d = Math.abs(it.offsetLeft - items[0].offsetLeft - left);
+          if (d < bestDist) { bestDist = d; best = i; }
+        });
+        if (left + track.clientWidth >= track.scrollWidth - 4) best = items.length - 1;
+        dots.forEach((d, i) => d.classList.toggle('is-active', i === best));
+        count.textContent = (best + 1) + ' / ' + items.length;
+      };
+      track.addEventListener('scroll', () => window.requestAnimationFrame(update), { passive: true });
+      built.push({ track, ind, update });
+    });
+
+    function placeFaq() {
+      if (!faqSection) return;
+      if (mq.matches) {
+        faqSection._inner.appendChild(faqSection._faqBlock);
+        faqSection.style.display = '';
+      } else {
+        faqSection._faqHome.appendChild(faqSection._faqBlock);
+        faqSection.style.display = 'none';
+      }
+    }
+    placeFaq();
+    if (mq.addEventListener) mq.addEventListener('change', placeFaq);
+
+    // FAQ on mobile: only one answer open at a time
+    document.querySelectorAll('[data-faq-q]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (!mq.matches) return;
+        const item = btn.closest('.hv-faq-item');
+        if (!item || !item.classList.contains('is-open')) return;
+        const list = item.parentElement;
+        list.querySelectorAll('.hv-faq-item.is-open').forEach(other => {
+          if (other === item) return;
+          other.classList.remove('is-open');
+          const q = other.querySelector('[data-faq-q]');
+          if (q) q.setAttribute('aria-expanded', 'false');
+        });
+      });
+    });
+
+    built.forEach(b => b.update());
+  })();
+
 })();
