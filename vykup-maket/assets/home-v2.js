@@ -157,6 +157,21 @@
     }
   ];
 
+  // Видео hero: не показывать недогруженный постер (он рисуется полосами сверху вниз)
+  document.querySelectorAll('.hv-hero__slide--video video').forEach(v => {
+    const reveal = () => v.classList.add('is-ready');
+    if (v.readyState >= 2) { reveal(); return; }
+    v.addEventListener('loadeddata', reveal, { once: true });
+    const poster = v.getAttribute('poster');
+    if (poster) {
+      const im = new Image();
+      im.onload = () => { if (im.decode) im.decode().then(reveal, reveal); else reveal(); };
+      im.onerror = reveal;
+      im.src = poster;
+    }
+    setTimeout(reveal, 4000);
+  });
+
   const slideEls = Array.from(document.querySelectorAll('[data-hero-slide]'));
   const tabEls = Array.from(document.querySelectorAll('[data-slide-tab]'));
   const heroTitleEl = document.querySelector('[data-hero-title]');

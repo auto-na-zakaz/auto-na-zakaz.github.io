@@ -345,6 +345,12 @@ button, input {
   transform: none;
   animation: none;
   background: #0b0c0f;
+  opacity: 0;
+}
+
+/* Показываем видео только когда постер целиком декодирован или есть первый кадр — без «прорисовки сверху вниз» */
+.hv-hero__slide--video video.is-ready {
+  opacity: 1;
 }
 
 .hv-hero__slide video:not([src]) {
