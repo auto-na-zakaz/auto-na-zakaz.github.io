@@ -1547,10 +1547,217 @@
     ALTS_URL_FALLBACK: ALTS_URL_FALLBACK
   };
 
+
+  // ===== Проданные — в конец всего каталога, а не только текущей страницы =====
+  // Каталог T951 берёт товары через XMLHttpRequest на /api/getproductslist/.
+  // Перехватываем ответ, собираем все товары этой выдачи (фильтр/сортировка),
+  // стабильно ставим sold в конец и отдаём Тильде запрошенный slice.
+  var as24CatalogSortHook = true;
+  var CATALOG_API_MAX_SIZE = 500;
+  var CATALOG_PRICES_WAIT_MS = 3800;
+  var catalogSortCache = {};
+  var catalogHookSawEarlyRender = false;
+
+  function catalogSku(prod) {
+    if (!prod) return '';
+    if (prod.sku) return String(prod.sku).trim();
+    if (prod.editions && prod.editions.length && prod.editions[0] && prod.editions[0].sku) {
+      return String(prod.editions[0].sku).trim();
+    }
+    return '';
+  }
+
+  function catalogIsSold(prod) {
+    var sku = catalogSku(prod);
+    var it = sku && PRICES ? PRICES[sku] : null;
+    return !!(it && it.status === 'sold');
+  }
+
+  function catalogStableSoldLast(products) {
+    var active = [];
+    var sold = [];
+    for (var i = 0; i < products.length; i++) {
+      if (catalogIsSold(products[i])) sold.push(products[i]);
+      else active.push(products[i]);
+    }
+    return active.concat(sold);
+  }
+
+  function catalogWaitPrices(ms) {
+    return new Promise(function (resolve) {
+      var done = false;
+      var timer = setTimeout(function () {
+        if (done) return;
+        done = true;
+        resolve(!!PRICES);
+      }, ms);
+      loadPrices().then(function () {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        resolve(!!PRICES);
+      });
+    });
+  }
+
+  function catalogParseUrl(url) {
+    try {
+      return new URL(url, window.location.href);
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function catalogCacheKey(u) {
+    var pairs = [];
+    u.searchParams.forEach(function (value, key) {
+      if (key === 'slice' || key === 'size' || key === 'c') return;
+      pairs.push(key + '=' + value);
+    });
+    pairs.sort();
+    return u.origin + u.pathname + '?' + pairs.join('&');
+  }
+
+  function catalogFetchJson(url) {
+    return window.fetch(url, { credentials: 'omit' }).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    });
+  }
+
+  function catalogLoadAll(u, firstData) {
+    var total = Number(firstData && firstData.total);
+    var have = firstData && firstData.products ? firstData.products.length : 0;
+    if (!isFinite(total) || total <= have) {
+      return Promise.resolve((firstData && firstData.products) ? firstData.products.slice() : []);
+    }
+    var pageSize = CATALOG_API_MAX_SIZE;
+    var pages = Math.ceil(total / pageSize);
+    var jobs = [];
+    for (var s = 1; s <= pages; s++) {
+      var nu = new URL(u.toString());
+      nu.searchParams.set('size', String(pageSize));
+      nu.searchParams.set('slice', String(s));
+      jobs.push(catalogFetchJson(nu.toString()));
+    }
+    return Promise.all(jobs).then(function (chunks) {
+      var all = [];
+      for (var i = 0; i < chunks.length; i++) {
+        var part = chunks[i] && chunks[i].products ? chunks[i].products : [];
+        all = all.concat(part);
+      }
+      if (all.length < total && firstData.products && firstData.products.length >= all.length) {
+        return firstData.products.slice();
+      }
+      return all;
+    });
+  }
+
+  function catalogSliceProducts(sorted, u, original) {
+    var size = parseInt(u.searchParams.get('size') || '', 10);
+    var slice = parseInt(u.searchParams.get('slice') || '1', 10);
+    if (!isFinite(slice) || slice < 1) slice = 1;
+    if (!isFinite(size) || size < 1) {
+      size = original && original.products ? original.products.length : sorted.length;
+    }
+    var start = (slice - 1) * size;
+    return sorted.slice(start, start + size);
+  }
+
+  function catalogRewrite(url, text) {
+    var u = catalogParseUrl(url);
+    if (!u || u.pathname.indexOf('/api/getproductslist/') === -1) return Promise.resolve(null);
+    var data;
+    try { data = JSON.parse(text); } catch (e) { return Promise.resolve(null); }
+    if (!data || !Array.isArray(data.products)) return Promise.resolve(null);
+
+    return catalogWaitPrices(CATALOG_PRICES_WAIT_MS).then(function (ok) {
+      if (!ok || !PRICES) return null;
+      var key = catalogCacheKey(u);
+      if (!catalogSortCache[key]) {
+        catalogSortCache[key] = catalogLoadAll(u, data).then(function (all) {
+          return catalogStableSoldLast(all);
+        }).catch(function () {
+          delete catalogSortCache[key];
+          return null;
+        });
+      }
+      return catalogSortCache[key].then(function (sorted) {
+        if (!sorted) return null;
+        var copy = {};
+        for (var k in data) {
+          if (Object.prototype.hasOwnProperty.call(data, k)) copy[k] = data[k];
+        }
+        copy.products = catalogSliceProducts(sorted, u, data);
+        return JSON.stringify(copy);
+      });
+    }).catch(function () { return null; });
+  }
+
+  function catalogSetResponse(xhr, text) {
+    try {
+      Object.defineProperty(xhr, 'responseText', { configurable: true, get: function () { return text; } });
+      Object.defineProperty(xhr, 'response', { configurable: true, get: function () { return text; } });
+    } catch (e) { /* ignore */ }
+  }
+
+  function catalogReloadIfNeeded() {
+    var grid = document.querySelector('.js-store-grid-cont .t-store__card');
+    if (!grid) return;
+    var active = document.querySelector('.t-store__pagination__item_active');
+    if (active) {
+      active.click();
+      return;
+    }
+    if (typeof window.t_store_loadProducts === 'function') {
+      try { window.t_store_loadProducts('', '577709766', window.tStoreOptions || {}, 1); } catch (e) { /* ignore */ }
+    }
+  }
+
+  (function installCatalogHook() {
+    if (!window.XMLHttpRequest) return;
+    var proto = XMLHttpRequest.prototype;
+    if (proto.__as24CatalogHook) return;
+    proto.__as24CatalogHook = true;
+    var origOpen = proto.open;
+    var origSend = proto.send;
+    proto.open = function (method, url) {
+      this.__as24Url = url == null ? '' : String(url);
+      return origOpen.apply(this, arguments);
+    };
+    proto.send = function () {
+      var xhr = this;
+      var url = xhr.__as24Url || '';
+      if (url.indexOf('/api/getproductslist/') !== -1) {
+        var prev = xhr.onload;
+        xhr.onload = function (ev) {
+          var text = '';
+          try { text = xhr.responseText; } catch (e) { text = ''; }
+          catalogRewrite(url, text).then(function (next) {
+            if (next) catalogSetResponse(xhr, next);
+            if (typeof prev === 'function') prev.call(xhr, ev);
+          }, function () {
+            if (typeof prev === 'function') prev.call(xhr, ev);
+          });
+        };
+      }
+      return origSend.apply(this, arguments);
+    };
+    if (document.querySelector('.js-store-grid-cont .t-store__card')) catalogHookSawEarlyRender = true;
+  })();
+
   // Курс запрашиваем сразу, не дожидаясь загрузки страницы:
   // тяжёлая страница Тильды доходит до DOMContentLoaded за несколько секунд.
   ratePromise = getRate();
   loadPrices();
+
+  loadPrices().then(function (ok) {
+    if (!ok || !PRICES) return;
+    if (catalogHookSawEarlyRender) {
+      catalogHookSawEarlyRender = false;
+      catalogReloadIfNeeded();
+    }
+  });
   loadPageAlts();
 
   if (document.readyState === 'loading') {
