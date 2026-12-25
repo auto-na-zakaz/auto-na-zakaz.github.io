@@ -299,14 +299,13 @@ button, input {
 /* ---------- Hero (Full-Screen Cinematic Slider + Video Support) ---------- */
 .hv-hero {
   position: relative;
-  min-height: 100svh;
-  min-height: 760px;
+  min-height: clamp(620px, 84vh, 760px);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding: 116px 0 38px;
+  padding: 92px 0 12px;
   overflow: hidden;
-  background: var(--bg);
+  background: #0b0c0f;
 }
 
 .hv-hero__slides {
@@ -321,6 +320,7 @@ button, input {
   opacity: 0;
   transition: opacity 0.9s var(--ease);
   pointer-events: none;
+  background: #0b0c0f;
 }
 
 .hv-hero__slide.is-active {
@@ -335,7 +335,16 @@ button, input {
   height: 100%;
   object-fit: cover;
   object-position: center;
-  transform: scale(1);
+  transform: none;
+}
+
+/* Видео-слайд: без масштабирования, кадр прижат вправо — BMW X5 и вывеска LAPIN CARS целиком */
+.hv-hero__slide--video video {
+  object-fit: cover;
+  object-position: right center;
+  transform: none;
+  animation: none;
+  background: #0b0c0f;
 }
 
 .hv-hero__slide video:not([src]) {
@@ -365,7 +374,7 @@ button, input {
   z-index: 2;
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 22px;
 }
 
 .hv-hero__top {
@@ -479,7 +488,7 @@ button, input {
 /* Slide Progress Switcher */
 .hv-hero__controls {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
   max-width: 760px;
 }
@@ -2123,5 +2132,45 @@ button, input {
   }
   .hv-modal__media {
     min-height: 220px;
+  }
+}
+
+/* ---------- Hero: планшеты и телефоны — видео-окно 16:9 целиком, без кропа по бокам ---------- */
+@media (max-width: 768px) {
+  .hv-hero {
+    min-height: 0;
+    justify-content: flex-start;
+    padding: 0 0 28px;
+    background: #0b0c0f;
+  }
+  .hv-hero__slides {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #0b0c0f;
+  }
+  .hv-hero__slide img,
+  .hv-hero__slide video,
+  .hv-hero__slide--video video {
+    object-fit: cover;
+    object-position: 72% center;
+    transform: none;
+    animation: none;
+  }
+  .hv-hero__vignette {
+    top: 0;
+    bottom: auto;
+    height: calc(100vw * 9 / 16 + 2px);
+    background:
+      linear-gradient(180deg, rgba(11, 12, 15, 0.55) 0%, rgba(11, 12, 15, 0.08) 32%, rgba(11, 12, 15, 0) 58%, rgba(11, 12, 15, 0.72) 86%, #0b0c0f 100%);
+  }
+  .hv-hero__content {
+    gap: 20px;
+    padding-top: 6px;
+  }
+  .hv-hero__controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
   }
 }

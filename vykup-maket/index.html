@@ -10,7 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/img/logo.png" type="image/png">
-  <link rel="stylesheet" href="assets/home-v2.css?v=bmw1">
+  <link rel="preload" as="image" href="assets/img/hero-v1-bmw-poster.jpg">
+  <link rel="stylesheet" href="assets/home-v2.css?v=bmw2">
 
   <script type="application/ld+json">
   {
@@ -147,17 +148,12 @@
     <!-- ======================== 1. CINEMATIC FULLSCREEN HERO ======================== -->
     <section class="hv-hero" data-wp-block="acf/hero-slider">
       <div class="hv-hero__slides" aria-hidden="true">
-        <div class="hv-hero__slide is-active" data-hero-slide="0">
-          <img src="assets/img/hero-v1-bmw-poster.png" alt="Срочный выкуп автомобилей в Москве и Санкт-Петербурге — чёрный BMW X5 в шоуруме Lapin Cars">
-          <video autoplay muted loop playsinline preload="auto" poster="assets/img/hero-v1-bmw-poster.png" src="assets/video/hero-v1-bmw.mp4"></video>
+        <div class="hv-hero__slide hv-hero__slide--video is-active" data-hero-slide="0">
+          <video autoplay muted loop playsinline preload="auto" poster="assets/img/hero-v1-bmw-poster.jpg" src="assets/video/hero-v1-bmw.mp4" aria-label="Срочный выкуп автомобилей в Москве и Санкт-Петербурге — чёрный BMW X5 в шоуруме Lapin Cars"></video>
         </div>
         <div class="hv-hero__slide" data-hero-slide="1">
           <video muted loop playsinline preload="none" data-video-src=""></video>
           <img src="assets/img/car-cla.jpg" alt="Выкуп кредитных и залоговых автомобилей">
-        </div>
-        <div class="hv-hero__slide" data-hero-slide="2">
-          <video muted loop playsinline preload="none" data-video-src=""></video>
-          <img src="assets/img/autovoz.jpg" alt="Выкуп битых авто и бесплатный эвакуатор">
         </div>
       </div>
       <div class="hv-hero__vignette" aria-hidden="true"></div>
@@ -199,11 +195,6 @@
             <span class="hv-slide-tab__bar"></span>
             <span class="hv-slide-tab__num hv-num">02</span>
             <span class="hv-slide-tab__label">Кредитные и залоговые</span>
-          </button>
-          <button type="button" class="hv-slide-tab" data-slide-tab="2">
-            <span class="hv-slide-tab__bar"></span>
-            <span class="hv-slide-tab__num hv-num">03</span>
-            <span class="hv-slide-tab__label">Битые и после ДТП</span>
           </button>
         </div>
 
@@ -1051,6 +1042,6 @@
     </div>
   </div>
 
-  <script src="assets/home-v2.js?v=bmw1"></script>
+  <script src="assets/home-v2.js?v=bmw2"></script>
 </body>
 </html>
