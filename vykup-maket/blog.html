@@ -5,131 +5,191 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Блог о продаже и выкупе авто — инструкции и разборы | Lapin Cars</title>
-  <meta name="description" content="Практические статьи о продаже кредитных, битых и проблемных автомобилей, юридические разборы ДКП, налогов и снятия с учёта в ГИБДД.">
+  <meta name="description" content="Практические статьи о продаже кредитных и битых авто, проверке снятия с учёта в ГИБДД, налогах 3-НДФЛ и формировании цены срочного выкупа.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/img/logo.png" type="image/png">
-  <link rel="stylesheet" href="assets/style.css">
-  
+  <link rel="stylesheet" href="assets/home-v2.css?v=bmw13">
+  <link rel="stylesheet" href="assets/inner-v2.css?v=bmw13">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://auto-na-zakaz.github.io/vykup-maket/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://auto-na-zakaz.github.io/vykup-maket/blog.html"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-  <div class="lc-topbar" data-wp-block="acf/geo-topbar">
-    <div class="lc-wrap lc-topbar__inner">
-      <div class="lc-city-switch" role="group" aria-label="Выбор города">
-        <button type="button" class="lc-city-btn is-active" data-city-btn="msk">Москва и МО</button>
-        <button type="button" class="lc-city-btn" data-city-btn="spb">Санкт-Петербург и ЛО</button>
+  <header class="hv-header" data-header data-wp-block="core/template-part-header">
+    <div class="hv-wrap hv-header__inner">
+      <div class="hv-header__left">
+        <a href="index.html" class="hv-logo" aria-label="Lapin Cars — Выкуп авто">
+          <img src="assets/img/logo.png" alt="Lapin Cars">
+        </a>
+        <span class="hv-header__divider" aria-hidden="true"></span>
+        <div class="hv-city-pill" role="group" aria-label="Выбор города">
+          <button type="button" class="hv-city-pill__btn is-active" data-city-btn="msk" aria-pressed="true">Москва</button>
+          <button type="button" class="hv-city-pill__btn" data-city-btn="spb" aria-pressed="false">СПб</button>
+        </div>
       </div>
-      <div class="lc-topbar__meta">
-        <span><i class="lc-dot"></i><span data-city-eta>Выезд оценщика по МСК и МО — 30–60 мин</span></span>
-        <span data-city-address>г. Москва, Краснопресненская набережная, 12</span>
-      </div>
-    </div>
-  </div>
 
-  <header class="lc-header" data-wp-block="core/template-part-header">
-    <div class="lc-wrap lc-header__inner">
-      <a href="index.html" class="lc-logo" aria-label="Lapin Выкуп Авто">
-        <span class="lc-brand-mark">LV</span>
-        <span class="lc-brand-text">LAPIN ВЫКУП<small>Москва и Санкт-Петербург</small></span>
-      </a>
-      <nav class="lc-nav" aria-label="Основное меню"><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="kejsy.html">Выкупленные авто</a><a href="otzyvy.html">Отзывы</a><a href="blog.html" class="is-active">Блог</a><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a></nav>
-      <div class="lc-header__right">
-        <a href="tel:+78003025921" class="lc-phone" data-city-phone>8 (800) 302-59-21</a>
-        <a href="index.html#calc" class="lc-btn lc-btn--primary lc-btn--sm">Оценить авто</a>
-        <button type="button" class="lc-burger" data-burger aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav class="hv-nav" aria-label="Основное меню">
+        <a href="uslugi.html">Услуги</a>
+        <a href="kejsy.html">Кейсы</a>
+        <a href="otzyvy.html">Отзывы</a>
+        <a href="blog.html" class="is-active" aria-current="page">Блог</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+      </nav>
+
+      <div class="hv-header__right">
+        <a href="tel:+78003025921" class="hv-phone hv-num" data-city-phone>8 (800) 302-59-21</a>
+        <a href="usluga-srochnyj-vykup.html#estimate" class="hv-btn hv-btn--primary hv-btn--sm hv-header__cta">Оценить авто</a>
+        <button type="button" class="hv-burger" data-burger aria-label="Открыть меню" aria-expanded="false">☰</button>
       </div>
     </div>
-    <nav class="lc-mobile-nav" data-mobile-nav aria-label="Мобильное меню">
-      <a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="kejsy.html">Выкупленные авто</a><a href="otzyvy.html">Отзывы</a><a href="blog.html" class="is-active">Блог</a><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a>
-      <div class="lc-mobile-nav__cta">
-        <a href="tel:+78003025921" class="lc-btn lc-btn--outline-light lc-btn--block" data-city-phone>8 (800) 302-59-21</a>
-        <a href="index.html#calc" class="lc-btn lc-btn--primary lc-btn--block">Оценить авто</a>
+
+    <nav class="hv-mobile-drawer" data-mobile-drawer aria-label="Мобильное меню">
+      <div class="hv-mobile-drawer__links">
+        <a href="uslugi.html">Услуги выкупа</a>
+        <a href="kejsy.html">Выкупленные авто</a>
+        <a href="otzyvy.html">Отзывы клиентов</a>
+        <a href="blog.html" class="is-active" aria-current="page">Блог</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+      </div>
+      <div class="hv-mobile-drawer__actions">
+        <a href="tel:+78003025921" class="hv-btn hv-btn--ghost hv-btn--block hv-num" data-city-phone>8 (800) 302-59-21</a>
+        <a href="usluga-srochnyj-vykup.html#estimate" class="hv-btn hv-btn--primary hv-btn--block">Оценить авто</a>
       </div>
     </nav>
   </header>
 
-  <nav class="lc-crumbs" aria-label="Хлебные крошки"><div class="lc-wrap"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Блог</li></ol></div></nav>
-
   <main>
-    
-    <section class="lc-hero lc-hero--compact">
-      <div class="lc-wrap">
-        <h1>Блог о продаже и выкупе авто</h1>
-        <p class="lc-lead">Практические инструкции для автовладельцев в Москве и Санкт-Петербурге: кредитные машины, ДКП, налоги и реальная оценка.</p>
+    <section class="hv-inner-hero" data-wp-block="acf/blog-hero">
+      <div class="hv-wrap hv-inner-hero__wrap">
+        <nav class="hv-breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span class="hv-breadcrumbs__sep">/</span>
+          <span class="hv-breadcrumbs__current">Блог</span>
+        </nav>
+
+        <div class="hv-inner-hero__eyebrow">База знаний · Информационный SEO-трафик</div>
+        <h1 class="hv-inner-hero__title">Блог о продаже и выкупе авто</h1>
+        <p class="hv-inner-hero__lead">Практические инструкции для автовладельцев в Москве и Санкт-Петербурге: кредитные машины, ДКП, налоги и реальная оценка.</p>
       </div>
     </section>
 
-    <section class="lc-section">
-      <div class="lc-wrap">
-        <div class="lc-filters" data-filter-group="blog">
-          <button type="button" class="lc-filter-btn is-active" data-filter-val="all">Все рубрики</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="credit">Кредитные и залоговые</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="legal">Юридические вопросы</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="eval">Оценка авто</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="tips">Советы продавцам</button>
+    <section class="hv-section hv-section--tone-mid hv-reveal" data-wp-block="acf/blog-grid">
+      <div class="hv-wrap">
+        <div class="hv-filters" data-filter-group="blog" role="group" aria-label="Рубрики блога">
+          <button type="button" class="hv-filter-btn is-active" data-filter-btn="all">Все рубрики</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="credit">Кредитные и залоговые</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="legal">Юридические вопросы</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="price">Оценка авто</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="tips">Советы продавцам</button>
         </div>
 
-        <div class="lc-grid-3">
-          <article class="lc-card" data-filter-item="blog" data-tags="credit,legal">
-            <span class="lc-card__num">Кредитные и залоговые · 7 мин</span>
-            <h3><a href="statya.html">Как продать кредитный автомобиль в 2026–2027 году без рисков</a></h3>
-            <p>Три законных способа продажи машины в залоге у банка: сравнение по срокам, деньгам и документам.</p>
-            <div class="lc-card__foot"><span>Обновлено 25.12.2026</span><a class="lc-link-accent" href="statya.html">Читать →</a></div>
+        <div class="hv-grid-3" data-filter-target="blog">
+          <article class="hv-card hv-card--accent hv-service-card" data-filter-item data-tags="credit">
+            <span class="hv-pill hv-pill--accent" style="align-self:flex-start;margin-bottom:14px">Кредитные и залоговые · 7 мин</span>
+            <h3 class="hv-card__title">Как продать кредитный автомобиль в 2026–2027 году без рисков</h3>
+            <p class="hv-card__text">Три законных способа продажи машины в залоге у банка: сравнение по срокам, деньгам и документам.</p>
+            <div class="hv-card__foot">
+              <span style="font-size:12.5px;color:var(--text-dim)">Обновлено 25.12.2026</span>
+              <a href="statya.html" class="hv-link-arrow">Читать →</a>
+            </div>
           </article>
-          <article class="lc-card" data-filter-item="blog" data-tags="legal">
-            <span class="lc-card__num">Юридические вопросы · 5 мин</span>
-            <h3><a href="statya.html">Как проверить снятие авто с учёта в ГИБДД после продажи по ДКП</a></h3>
-            <p>Что делать на 11-й день после сделки через Госуслуги, чтобы не платить чужие штрафы и налог.</p>
-            <div class="lc-card__foot"><span>Инструкция</span><a class="lc-link-accent" href="statya.html">Читать →</a></div>
+
+          <article class="hv-card hv-service-card" data-filter-item data-tags="legal">
+            <span class="hv-pill" style="align-self:flex-start;margin-bottom:14px">Юридические вопросы · 5 мин</span>
+            <h3 class="hv-card__title">Как проверить снятие авто с учёта в ГИБДД после продажи по ДКП</h3>
+            <p class="hv-card__text">Что делать на 11-й день после сделки через Госуслуги, чтобы не платить чужие штрафы и налог.</p>
+            <div class="hv-card__foot">
+              <span style="font-size:12.5px;color:var(--text-dim)">Инструкция</span>
+              <a href="statya.html" class="hv-link-arrow">Читать →</a>
+            </div>
           </article>
-          <article class="lc-card" data-filter-item="blog" data-tags="eval">
-            <span class="lc-card__num">Оценка авто · 6 мин</span>
-            <h3><a href="statya.html">Из чего складывается цена срочного выкупа и почему она ниже Авито</a></h3>
-            <p>Разбираем разницу между ценой в объявлении и реальной ценой сделки, расходы на подготовку и диагностику.</p>
-            <div class="lc-card__foot"><span>Разбор</span><a class="lc-link-accent" href="statya.html">Читать →</a></div>
+
+          <article class="hv-card hv-service-card" data-filter-item data-tags="price">
+            <span class="hv-pill" style="align-self:flex-start;margin-bottom:14px">Оценка авто · 6 мин</span>
+            <h3 class="hv-card__title">Из чего складывается цена срочного выкупа и почему она ниже Авито</h3>
+            <p class="hv-card__text">Разбираем разницу между ценой в объявлении и реальной ценой сделки, расходы на подготовку и диагностику.</p>
+            <div class="hv-card__foot">
+              <span style="font-size:12.5px;color:var(--text-dim)">Разбор</span>
+              <a href="usluga-srochnyj-vykup.html" class="hv-link-arrow">Смотреть формулу →</a>
+            </div>
           </article>
-          <article class="lc-card" data-filter-item="blog" data-tags="tips">
-            <span class="lc-card__num">Советы продавцам · 5 мин</span>
-            <h3><a href="statya.html">Продать битое авто сразу или сначала ремонтировать: считаем выгоду</a></h3>
-            <p>Сравниваем смету кузовного ремонта, время простоя и итоговую сумму на руках после продажи.</p>
-            <div class="lc-card__foot"><span>Расчёт</span><a class="lc-link-accent" href="statya.html">Читать →</a></div>
+
+          <article class="hv-card hv-service-card" data-filter-item data-tags="tips">
+            <span class="hv-pill" style="align-self:flex-start;margin-bottom:14px">Советы продавцам · 5 мин</span>
+            <h3 class="hv-card__title">Продать битое авто сразу или сначала ремонтировать: считаем выгоду</h3>
+            <p class="hv-card__text">Сравниваем смету кузовного ремонта, время простоя и итоговую сумму на руках после продажи.</p>
+            <div class="hv-card__foot">
+              <span style="font-size:12.5px;color:var(--text-dim)">Расчёт</span>
+              <a href="uslugi.html#dtp" class="hv-link-arrow">Подробнее →</a>
+            </div>
           </article>
-          <article class="lc-card" data-filter-item="blog" data-tags="legal,tips">
-            <span class="lc-card__num">Юридические вопросы · 4 мин</span>
-            <h3><a href="statya.html">Налог 13% с продажи автомобиля: когда нужно подавать 3-НДФЛ</a></h3>
-            <p>Срок владения 3 года, вычет 250 000 ₽ и какие бумаги из сделки выкупа пригодятся для ФНС.</p>
-            <div class="lc-card__foot"><span>Налоги 2026–2027</span><a class="lc-link-accent" href="statya.html">Читать →</a></div>
+
+          <article class="hv-card hv-service-card" data-filter-item data-tags="legal">
+            <span class="hv-pill" style="align-self:flex-start;margin-bottom:14px">Юридические вопросы · 4 мин</span>
+            <h3 class="hv-card__title">Налог 13% с продажи автомобиля: когда нужно подавать 3-НДФЛ</h3>
+            <p class="hv-card__text">Срок владения 3 года, вычет 250 000 ₽ и какие бумаги из сделки выкупа пригодятся для ФНС.</p>
+            <div class="hv-card__foot">
+              <span style="font-size:12.5px;color:var(--text-dim)">Налоги 2026–2027</span>
+              <a href="statya.html" class="hv-link-arrow">Читать →</a>
+            </div>
           </article>
-          <article class="lc-card" data-filter-item="blog" data-tags="eval,tips">
-            <span class="lc-card__num">Советы продавцам · 6 мин</span>
-            <h3><a href="statya.html">Как отличить официальный автовыкуп от серых перекупщиков</a></h3>
-            <p>Пять пунктов проверки до встречи: ИНН юрлица, бланк ДКП, способ оплаты и переоформление в ГИБДД.</p>
-            <div class="lc-card__foot"><span>Чек-лист</span><a class="lc-link-accent" href="statya.html">Читать →</a></div>
+
+          <article class="hv-card hv-service-card" data-filter-item data-tags="tips">
+            <span class="hv-pill" style="align-self:flex-start;margin-bottom:14px">Советы продавцам · 6 мин</span>
+            <h3 class="hv-card__title">Как отличить официальный автовыкуп от серых перекупщиков</h3>
+            <p class="hv-card__text">Пять пунктов проверки до встречи: ИНН юрлица, бланк ДКП, способ оплаты и переоформление в ГИБДД.</p>
+            <div class="hv-card__foot">
+              <span style="font-size:12.5px;color:var(--text-dim)">Чек-лист</span>
+              <a href="o-kompanii.html" class="hv-link-arrow">О компании →</a>
+            </div>
           </article>
         </div>
+      </div>
+    </section>
 
-        <div class="lc-author-box" style="margin-top:34px">
-          <div class="lc-author-box__ava">LC</div>
+    <section class="hv-section hv-section--tone-elevated hv-reveal" data-wp-block="acf/blog-author">
+      <div class="hv-wrap">
+        <div class="hv-author-box">
+          <div class="hv-author-box__avatar">LC</div>
           <div>
-            <strong>Отдел оценки и юридического сопровождения Lapin Cars</strong>
-            <div style="font-size:14px;color:var(--text-2)">Материалы проверяют специалисты, которые ежедневно проводят сделки выкупа в Москве и Санкт-Петербурге. При переносе на WordPress сюда подключаются карточки реальных экспертов с фото и стажем.</div>
+            <div style="font-weight:700;color:#fff;font-size:16px;margin-bottom:4px">Отдел оценки и юридического сопровождения Lapin Cars</div>
+            <div style="font-size:14px;color:var(--text-muted)">Материалы проверяют специалисты, которые ежедневно проводят сделки выкупа в Москве и Санкт-Петербурге (ООО «АВТОТЕХЦЕНТР ИРИНОВСКИЙ»).</div>
           </div>
         </div>
       </div>
     </section>
-  
   </main>
 
-  <footer class="lc-footer" data-wp-block="core/template-part-footer">
-    <div class="lc-wrap">
-      <div class="lc-footer__grid">
+  <footer class="hv-footer" data-wp-block="core/template-part-footer">
+    <div class="hv-wrap">
+      <div class="hv-footer__grid">
         <div>
-          <a href="index.html" class="lc-logo" style="margin-bottom:14px">
+          <a href="index.html" class="hv-logo" style="margin-bottom:14px">
             <img src="assets/img/logo.png" alt="Lapin Cars">
           </a>
-          <p style="font-size:14px;color:#a3a3ab;margin:0 0 12px">Покупаем автомобили в собственный автосалон в Москве, Московской области, Санкт-Петербурге и Ленобласти. Оформление по ДКП и выплата в день обращения.</p>
-          <p style="font-size:13px;color:#a3a3ab;margin:0">
+          <p style="font-size:13.5px;color:var(--text-muted);margin:0 0 12px">Срочный выкуп автомобилей в Москве, МО, Санкт-Петербурге и Ленобласти. Оформление по ДКП и выплата в день обращения.</p>
+          <p style="font-size:12.5px;color:var(--text-dim);margin:0">
             ООО «АВТОТЕХЦЕНТР ИРИНОВСКИЙ»<br>
             ИНН 7801328928 · КПП 784201001 · ОГРН 1177847087330
           </p>
@@ -138,10 +198,10 @@
           <h4>Услуги выкупа</h4>
           <ul>
             <li><a href="usluga-srochnyj-vykup.html">Срочный выкуп авто</a></li>
-            <li><a href="uslugi.html#dtp">Битые и после ДТП</a></li>
             <li><a href="uslugi.html#credit">Кредитные и залоговые</a></li>
+            <li><a href="uslugi.html#dtp">Битые и после ДТП</a></li>
             <li><a href="uslugi.html#premium">Премиум-автомобили</a></li>
-            <li><a href="uslugi.html#commercial">Выкуп у юрлиц и лизинг</a></li>
+            <li><a href="uslugi.html#commercial">Юрлица и лизинг</a></li>
           </ul>
         </div>
         <div>
@@ -155,24 +215,24 @@
           </ul>
         </div>
         <div>
-          <h4>Офисы и связь</h4>
+          <h4>Связь</h4>
           <ul>
-            <li><strong style="color:#fff">Москва:</strong> Краснопресненская наб., 12</li>
-            <li><strong style="color:#fff">СПб:</strong> Заневский пр., 72 к1, ТЦ «Заневский каскад 1», оф. 3-01</li>
-            <li><strong style="color:#fff">Мастерская СПб:</strong> Ириновский пр., 14 к1, лит. Б</li>
-            <li><a href="tel:+78003025921" style="color:#f5921e;font-weight:600">8 (800) 302-59-21</a> (федеральный)</li>
-            <li><a href="tel:+78126401888" style="color:#f5921e;font-weight:600">+7 (812) 640-18-88</a> (СПб)</li>
+            <li><a href="tel:+78003025921" class="hv-num" style="color:var(--accent);font-weight:700">8 (800) 302-59-21</a> (МСК / РФ)</li>
+            <li><a href="tel:+78126401888" class="hv-num" style="color:var(--accent);font-weight:700">+7 (812) 640-18-88</a> (СПб)</li>
             <li><a href="https://t.me/Lapin_Cars_Club" target="_blank" rel="noopener">Telegram: @Lapin_Cars_Club</a></li>
+            <li><a href="o-kompanii.html#docs">Образец ДКП и реквизиты</a></li>
           </ul>
         </div>
       </div>
-      <div class="lc-footer__bottom">
+
+      <div class="hv-footer__bottom">
         <span>© 2014–2026 Lapin Cars · ООО «АВТОТЕХЦЕНТР ИРИНОВСКИЙ»</span>
-        <span>Макет сайта выкупа авто (WordPress-ready) · <a href="o-kompanii.html#docs" style="color:#f5921e">Реквизиты и ДКП</a></span>
+        <span>Макет v2 (Dark Theme · WordPress-ready)</span>
       </div>
     </div>
   </footer>
 
-  <script src="assets/app.js"></script>
+  <script src="assets/home-v2.js?v=bmw13"></script>
+  <script src="assets/inner-v2.js?v=bmw13"></script>
 </body>
 </html>

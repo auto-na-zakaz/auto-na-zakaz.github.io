@@ -4,131 +4,212 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Отзывы клиентов о выкупе авто в Москве и СПб — Lapin Cars</title>
-  <meta name="description" content="Отзывы автовладельцев о срочном выкупе, продаже кредитных и битых автомобилей в Lapin Cars. Ссылки на Яндекс Карты и 2ГИС.">
+  <title>Отзывы клиентов о выкупе авто в Москве и Санкт-Петербурге — Lapin Cars</title>
+  <meta name="description" content="Отзывы автовладельцев о срочном, кредитном и послеаварийном выкупе в Lapin Cars, виджеты Яндекс Карт, 2ГИС и открытый Telegram-канал выдач.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/img/logo.png" type="image/png">
-  <link rel="stylesheet" href="assets/style.css">
-  
+  <link rel="stylesheet" href="assets/home-v2.css?v=bmw13">
+  <link rel="stylesheet" href="assets/inner-v2.css?v=bmw13">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://auto-na-zakaz.github.io/vykup-maket/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Отзывы клиентов",
+      "item": "https://auto-na-zakaz.github.io/vykup-maket/otzyvy.html"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-  <div class="lc-topbar" data-wp-block="acf/geo-topbar">
-    <div class="lc-wrap lc-topbar__inner">
-      <div class="lc-city-switch" role="group" aria-label="Выбор города">
-        <button type="button" class="lc-city-btn is-active" data-city-btn="msk">Москва и МО</button>
-        <button type="button" class="lc-city-btn" data-city-btn="spb">Санкт-Петербург и ЛО</button>
+  <header class="hv-header" data-header data-wp-block="core/template-part-header">
+    <div class="hv-wrap hv-header__inner">
+      <div class="hv-header__left">
+        <a href="index.html" class="hv-logo" aria-label="Lapin Cars — Выкуп авто">
+          <img src="assets/img/logo.png" alt="Lapin Cars">
+        </a>
+        <span class="hv-header__divider" aria-hidden="true"></span>
+        <div class="hv-city-pill" role="group" aria-label="Выбор города">
+          <button type="button" class="hv-city-pill__btn is-active" data-city-btn="msk" aria-pressed="true">Москва</button>
+          <button type="button" class="hv-city-pill__btn" data-city-btn="spb" aria-pressed="false">СПб</button>
+        </div>
       </div>
-      <div class="lc-topbar__meta">
-        <span><i class="lc-dot"></i><span data-city-eta>Выезд оценщика по МСК и МО — 30–60 мин</span></span>
-        <span data-city-address>г. Москва, Краснопресненская набережная, 12</span>
-      </div>
-    </div>
-  </div>
 
-  <header class="lc-header" data-wp-block="core/template-part-header">
-    <div class="lc-wrap lc-header__inner">
-      <a href="index.html" class="lc-logo" aria-label="Lapin Выкуп Авто">
-        <span class="lc-brand-mark">LV</span>
-        <span class="lc-brand-text">LAPIN ВЫКУП<small>Москва и Санкт-Петербург</small></span>
-      </a>
-      <nav class="lc-nav" aria-label="Основное меню"><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="kejsy.html">Выкупленные авто</a><a href="otzyvy.html" class="is-active">Отзывы</a><a href="blog.html">Блог</a><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a></nav>
-      <div class="lc-header__right">
-        <a href="tel:+78003025921" class="lc-phone" data-city-phone>8 (800) 302-59-21</a>
-        <a href="index.html#calc" class="lc-btn lc-btn--primary lc-btn--sm">Оценить авто</a>
-        <button type="button" class="lc-burger" data-burger aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav class="hv-nav" aria-label="Основное меню">
+        <a href="uslugi.html">Услуги</a>
+        <a href="kejsy.html">Кейсы</a>
+        <a href="otzyvy.html" class="is-active" aria-current="page">Отзывы</a>
+        <a href="blog.html">Блог</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+      </nav>
+
+      <div class="hv-header__right">
+        <a href="tel:+78003025921" class="hv-phone hv-num" data-city-phone>8 (800) 302-59-21</a>
+        <a href="#estimate" class="hv-btn hv-btn--primary hv-btn--sm hv-header__cta">Оценить авто</a>
+        <button type="button" class="hv-burger" data-burger aria-label="Открыть меню" aria-expanded="false">☰</button>
       </div>
     </div>
-    <nav class="lc-mobile-nav" data-mobile-nav aria-label="Мобильное меню">
-      <a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="kejsy.html">Выкупленные авто</a><a href="otzyvy.html" class="is-active">Отзывы</a><a href="blog.html">Блог</a><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a>
-      <div class="lc-mobile-nav__cta">
-        <a href="tel:+78003025921" class="lc-btn lc-btn--outline-light lc-btn--block" data-city-phone>8 (800) 302-59-21</a>
-        <a href="index.html#calc" class="lc-btn lc-btn--primary lc-btn--block">Оценить авто</a>
+
+    <nav class="hv-mobile-drawer" data-mobile-drawer aria-label="Мобильное меню">
+      <div class="hv-mobile-drawer__links">
+        <a href="uslugi.html">Услуги выкупа</a>
+        <a href="kejsy.html">Выкупленные авто</a>
+        <a href="otzyvy.html" class="is-active" aria-current="page">Отзывы клиентов</a>
+        <a href="blog.html">Блог</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+      </div>
+      <div class="hv-mobile-drawer__actions">
+        <a href="tel:+78003025921" class="hv-btn hv-btn--ghost hv-btn--block hv-num" data-city-phone>8 (800) 302-59-21</a>
+        <a href="#estimate" class="hv-btn hv-btn--primary hv-btn--block">Оценить авто</a>
       </div>
     </nav>
   </header>
 
-  <nav class="lc-crumbs" aria-label="Хлебные крошки"><div class="lc-wrap"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Отзывы</li></ol></div></nav>
-
   <main>
-    
-    <section class="lc-hero lc-hero--compact">
-      <div class="lc-wrap">
-        <h1>Отзывы клиентов</h1>
-        <p class="lc-lead">На боевом сайте на WordPress этот раздел объединяет виджеты независимых площадок (Яндекс Карты, 2ГИС, Авито) и проверенные отзывы по конкретным сделкам.</p>
+    <section class="hv-inner-hero" data-wp-block="acf/reviews-hero">
+      <div class="hv-wrap hv-inner-hero__wrap">
+        <nav class="hv-breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span class="hv-breadcrumbs__sep">/</span>
+          <span class="hv-breadcrumbs__current">Отзывы клиентов</span>
+        </nav>
+
+        <div class="hv-inner-hero__eyebrow">Репутация и E-E-A-T</div>
+        <h1 class="hv-inner-hero__title">Отзывы клиентов</h1>
+        <p class="hv-inner-hero__lead">На боевом сайте на WordPress этот раздел объединяет виджеты независимых площадок (Яндекс Карты, 2ГИС, Авито) и проверенные отзывы по конкретным сделкам.</p>
+
+        <div class="hv-note">
+          <strong>Примечание макета:</strong> сводка площадок и карточки ниже — демонстрационный шаблон структуры раздела отзывов. Перед запуском подключаются реальные рейтинги и отзывы с карточек Lapin Cars на Яндекс Картах, 2ГИС и Авито.
+        </div>
       </div>
     </section>
 
-    <section class="lc-section">
-      <div class="lc-wrap">
-        <div class="lc-note-bar"><strong>Примечание макета:</strong> сводка площадок и карточки ниже — демонстрационный шаблон структуры раздела отзывов. Перед запуском подключаются реальные рейтинги и отзывы с карточек Lapin Cars на Яндекс Картах, 2ГИС и Авито.</div>
-
-        <div class="lc-grid-3" style="margin-bottom:32px">
-          <div class="lc-card">
-            <span class="lc-card__num">Яндекс Карты</span>
-            <h3>Карточка организации</h3>
-            <p>Подключается официальный виджет рейтинга и свежих отзывов по офисам в Санкт-Петербурге и Москве.</p>
-            <div class="lc-card__foot"><span>Внешняя площадка</span><a class="lc-link-accent" href="kontakty.html">Адреса офисов →</a></div>
-          </div>
-          <div class="lc-card">
-            <span class="lc-card__num">2ГИС</span>
-            <h3>Независимые оценки</h3>
-            <p>Виджет 2ГИС усиливает локальный GEO-траст для Москвы и Санкт-Петербурга в поиске и картах.</p>
-            <div class="lc-card__foot"><span>GEO-фактор</span><a class="lc-link-accent" href="kontakty.html">Филиалы →</a></div>
-          </div>
-          <div class="lc-card">
-            <span class="lc-card__num">Telegram</span>
-            <h3>Канал выдач и кейсов</h3>
-            <p>Реальная активность компании и выдачи автомобилей публикуются в открытом канале @Lapin_Cars_Club.</p>
-            <div class="lc-card__foot"><span>Открытый канал</span><a class="lc-link-accent" href="https://t.me/Lapin_Cars_Club" target="_blank" rel="noopener">Открыть TG →</a></div>
-          </div>
-        </div>
-
-        <div class="lc-filters" data-filter-group="reviews">
-          <button type="button" class="lc-filter-btn is-active" data-filter-val="all">Все отзывы</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="msk">Москва</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="spb">Санкт-Петербург</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="credit">Кредитные авто</button>
-        </div>
-
-        <div class="lc-grid-3">
-          <article class="lc-card" data-filter-item="reviews" data-tags="spb">
-            <div class="lc-review__head">
-              <div><div class="lc-review__author">Пример отзыва №1 (шаблон)</div><div class="lc-review__meta">Санкт-Петербург · Срочный выкуп</div></div>
-              <span class="lc-stars">★★★★★</span>
+    <section class="hv-section hv-section--tone-mid hv-reveal" data-wp-block="acf/reviews-platforms">
+      <div class="hv-wrap">
+        <div class="hv-grid-3">
+          <article class="hv-card hv-service-card">
+            <span class="hv-pill hv-pill--accent" style="align-self:flex-start;margin-bottom:14px">Яндекс Карты</span>
+            <h3 class="hv-card__title">Карточка организации</h3>
+            <p class="hv-card__text">Подключается официальный виджет рейтинга и свежих отзывов по офисам в Санкт-Петербурге и Москве.</p>
+            <div class="hv-card__foot">
+              <span style="font-size:12.5px;color:var(--text-dim)">Внешняя площадка</span>
+              <a href="kontakty.html" class="hv-link-arrow">Адреса офисов →</a>
             </div>
-            <p>«Приехал в офис в Заневском каскаде, осмотрели машину за полчаса, назвали цену как по телефону. Договор оформили сразу, деньги перевели на карту до передачи ключей.»</p>
           </article>
-          <article class="lc-card" data-filter-item="reviews" data-tags="msk,credit">
-            <div class="lc-review__head">
-              <div><div class="lc-review__author">Пример отзыва №2 (шаблон)</div><div class="lc-review__meta">Москва · Кредитный автомобиль</div></div>
-              <span class="lc-stars">★★★★★</span>
+
+          <article class="hv-card hv-service-card">
+            <span class="hv-pill hv-pill--green" style="align-self:flex-start;margin-bottom:14px">2ГИС</span>
+            <h3 class="hv-card__title">Независимые оценки</h3>
+            <p class="hv-card__text">Виджет 2ГИС усиливает локальный GEO-траст для Москвы и Санкт-Петербурга в поиске и картах.</p>
+            <div class="hv-card__foot">
+              <span style="font-size:12.5px;color:var(--text-dim)">GEO-фактор</span>
+              <a href="kontakty.html" class="hv-link-arrow">Филиалы →</a>
             </div>
-            <p>«Нужно было срочно закрыть автокредит. Специалист приехал в ЗАО, проверили справку об остатке, погасили долг в банке и остаток перевели в тот же день. Без беготни.»</p>
           </article>
-          <article class="lc-card" data-filter-item="reviews" data-tags="spb">
-            <div class="lc-review__head">
-              <div><div class="lc-review__author">Пример отзыва №3 (шаблон)</div><div class="lc-review__meta">Санкт-Петербург · После ДТП</div></div>
-              <span class="lc-stars">★★★★★</span>
+
+          <article class="hv-card hv-service-card">
+            <span class="hv-pill" style="align-self:flex-start;margin-bottom:14px">Telegram</span>
+            <h3 class="hv-card__title">Канал выдач и кейсов</h3>
+            <p class="hv-card__text">Реальная активность компании и выдачи автомобилей публикуются в открытом канале @Lapin_Cars_Club.</p>
+            <div class="hv-card__foot">
+              <span style="font-size:12.5px;color:var(--text-dim)">Открытый канал</span>
+              <a href="https://t.me/Lapin_Cars_Club" target="_blank" rel="noopener" class="hv-link-arrow">Открыть TG →</a>
             </div>
-            <p>«После аварии перекупщики давали копейки. Здесь посчитали с учётом своего кузовного цеха, эвакуатор прислали бесплатно, через неделю проверил на Госуслугах — машина уже снята с учёта.»</p>
           </article>
         </div>
       </div>
     </section>
-  
+
+    <section class="hv-section hv-section--tone-elevated hv-reveal" data-wp-block="acf/reviews-list">
+      <div class="hv-wrap">
+        <div class="hv-filters" data-filter-group="reviews" role="group" aria-label="Фильтр отзывов">
+          <button type="button" class="hv-filter-btn is-active" data-filter-btn="all">Все отзывы</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="msk">Москва</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="spb">Санкт-Петербург</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="credit">Кредитные авто</button>
+        </div>
+
+        <div class="hv-grid-3" data-filter-target="reviews">
+          <article class="hv-review-card" data-filter-item data-tags="spb,urgent">
+            <div class="hv-review-card__head">
+              <div>
+                <div class="hv-review-card__author">Пример отзыва №1 (шаблон)</div>
+                <div class="hv-review-card__meta">Санкт-Петербург · Срочный выкуп</div>
+              </div>
+              <div class="hv-stars" aria-label="5 из 5">★★★★★</div>
+            </div>
+            <p class="hv-review-card__text">«Приехал в офис в Заневском каскаде, осмотрели машину за полчаса, назвали цену как по телефону. Договор оформили сразу, деньги перевели на карту до передачи ключей.»</p>
+          </article>
+
+          <article class="hv-review-card" data-filter-item data-tags="msk,credit">
+            <div class="hv-review-card__head">
+              <div>
+                <div class="hv-review-card__author">Пример отзыва №2 (шаблон)</div>
+                <div class="hv-review-card__meta">Москва · Кредитный автомобиль</div>
+              </div>
+              <div class="hv-stars" aria-label="5 из 5">★★★★★</div>
+            </div>
+            <p class="hv-review-card__text">«Нужно было срочно закрыть автокредит. Специалист приехал в ЗАО, проверили справку об остатке, погасили долг в банке и остаток перевели в тот же день. Без беготни.»</p>
+          </article>
+
+          <article class="hv-review-card" data-filter-item data-tags="spb,dtp">
+            <div class="hv-review-card__head">
+              <div>
+                <div class="hv-review-card__author">Пример отзыва №3 (шаблон)</div>
+                <div class="hv-review-card__meta">Санкт-Петербург · После ДТП</div>
+              </div>
+              <div class="hv-stars" aria-label="5 из 5">★★★★★</div>
+            </div>
+            <p class="hv-review-card__text">«После аварии перекупщики давали копейки. Здесь посчитали с учётом своего кузовного цеха, эвакуатор прислали бесплатно, через неделю проверил на Госуслугах — машина уже снята с учёта.»</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="hv-section hv-section--tone-deep hv-reveal" id="estimate" data-wp-block="acf/reviews-cta">
+      <div class="hv-wrap">
+        <div class="hv-cta-band">
+          <div>
+            <span class="hv-sec-kicker">Проверьте наш сервис на деле</span>
+            <h2 class="hv-sec-title" style="margin-bottom:10px">Получите честную оценку за 5 минут</h2>
+            <p class="hv-sec-sub" style="margin:0">Без навязчивых звонков и занижения цены на месте. Работаем в <span data-city-prep>Москве и МО</span> и Санкт-Петербурге.</p>
+          </div>
+          <div class="hv-form-panel">
+            <form class="hv-form-stack" data-inner-form>
+              <input type="text" class="hv-input" name="car" placeholder="Марка, модель и год" required aria-label="Марка, модель и год">
+              <input type="tel" class="hv-input hv-num" name="phone" placeholder="+7 (___) ___-__-__" required aria-label="Телефон">
+              <button type="submit" class="hv-btn hv-btn--primary hv-btn--block">Узнать цену →</button>
+            </form>
+            <div class="hv-form-msg" data-form-msg role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="lc-footer" data-wp-block="core/template-part-footer">
-    <div class="lc-wrap">
-      <div class="lc-footer__grid">
+  <footer class="hv-footer" data-wp-block="core/template-part-footer">
+    <div class="hv-wrap">
+      <div class="hv-footer__grid">
         <div>
-          <a href="index.html" class="lc-logo" style="margin-bottom:14px">
+          <a href="index.html" class="hv-logo" style="margin-bottom:14px">
             <img src="assets/img/logo.png" alt="Lapin Cars">
           </a>
-          <p style="font-size:14px;color:#a3a3ab;margin:0 0 12px">Покупаем автомобили в собственный автосалон в Москве, Московской области, Санкт-Петербурге и Ленобласти. Оформление по ДКП и выплата в день обращения.</p>
-          <p style="font-size:13px;color:#a3a3ab;margin:0">
+          <p style="font-size:13.5px;color:var(--text-muted);margin:0 0 12px">Срочный выкуп автомобилей в Москве, МО, Санкт-Петербурге и Ленобласти. Оформление по ДКП и выплата в день обращения.</p>
+          <p style="font-size:12.5px;color:var(--text-dim);margin:0">
             ООО «АВТОТЕХЦЕНТР ИРИНОВСКИЙ»<br>
             ИНН 7801328928 · КПП 784201001 · ОГРН 1177847087330
           </p>
@@ -137,10 +218,10 @@
           <h4>Услуги выкупа</h4>
           <ul>
             <li><a href="usluga-srochnyj-vykup.html">Срочный выкуп авто</a></li>
-            <li><a href="uslugi.html#dtp">Битые и после ДТП</a></li>
             <li><a href="uslugi.html#credit">Кредитные и залоговые</a></li>
+            <li><a href="uslugi.html#dtp">Битые и после ДТП</a></li>
             <li><a href="uslugi.html#premium">Премиум-автомобили</a></li>
-            <li><a href="uslugi.html#commercial">Выкуп у юрлиц и лизинг</a></li>
+            <li><a href="uslugi.html#commercial">Юрлица и лизинг</a></li>
           </ul>
         </div>
         <div>
@@ -154,24 +235,24 @@
           </ul>
         </div>
         <div>
-          <h4>Офисы и связь</h4>
+          <h4>Связь</h4>
           <ul>
-            <li><strong style="color:#fff">Москва:</strong> Краснопресненская наб., 12</li>
-            <li><strong style="color:#fff">СПб:</strong> Заневский пр., 72 к1, ТЦ «Заневский каскад 1», оф. 3-01</li>
-            <li><strong style="color:#fff">Мастерская СПб:</strong> Ириновский пр., 14 к1, лит. Б</li>
-            <li><a href="tel:+78003025921" style="color:#f5921e;font-weight:600">8 (800) 302-59-21</a> (федеральный)</li>
-            <li><a href="tel:+78126401888" style="color:#f5921e;font-weight:600">+7 (812) 640-18-88</a> (СПб)</li>
+            <li><a href="tel:+78003025921" class="hv-num" style="color:var(--accent);font-weight:700">8 (800) 302-59-21</a> (МСК / РФ)</li>
+            <li><a href="tel:+78126401888" class="hv-num" style="color:var(--accent);font-weight:700">+7 (812) 640-18-88</a> (СПб)</li>
             <li><a href="https://t.me/Lapin_Cars_Club" target="_blank" rel="noopener">Telegram: @Lapin_Cars_Club</a></li>
+            <li><a href="o-kompanii.html#docs">Образец ДКП и реквизиты</a></li>
           </ul>
         </div>
       </div>
-      <div class="lc-footer__bottom">
+
+      <div class="hv-footer__bottom">
         <span>© 2014–2026 Lapin Cars · ООО «АВТОТЕХЦЕНТР ИРИНОВСКИЙ»</span>
-        <span>Макет сайта выкупа авто (WordPress-ready) · <a href="o-kompanii.html#docs" style="color:#f5921e">Реквизиты и ДКП</a></span>
+        <span>Макет v2 (Dark Theme · WordPress-ready)</span>
       </div>
     </div>
   </footer>
 
-  <script src="assets/app.js"></script>
+  <script src="assets/home-v2.js?v=bmw13"></script>
+  <script src="assets/inner-v2.js?v=bmw13"></script>
 </body>
 </html>

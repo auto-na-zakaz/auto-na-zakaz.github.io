@@ -5,144 +5,246 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Выкупленные автомобили в Москве и СПб — кейсы Lapin Cars</title>
-  <meta name="description" content="Примеры выкупленных автомобилей с указанием города, пробега, состояния, срока сделки и суммы выкупа.">
+  <meta name="description" content="Примеры сделок по срочному, кредитному и послеаварийному выкупу автомобилей в Москве, МО, Санкт-Петербурге и Ленобласти с суммами выплат и сроками.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/img/logo.png" type="image/png">
-  <link rel="stylesheet" href="assets/style.css">
-  
+  <link rel="stylesheet" href="assets/home-v2.css?v=bmw13">
+  <link rel="stylesheet" href="assets/inner-v2.css?v=bmw13">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://auto-na-zakaz.github.io/vykup-maket/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Выкупленные авто",
+      "item": "https://auto-na-zakaz.github.io/vykup-maket/kejsy.html"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-  <div class="lc-topbar" data-wp-block="acf/geo-topbar">
-    <div class="lc-wrap lc-topbar__inner">
-      <div class="lc-city-switch" role="group" aria-label="Выбор города">
-        <button type="button" class="lc-city-btn is-active" data-city-btn="msk">Москва и МО</button>
-        <button type="button" class="lc-city-btn" data-city-btn="spb">Санкт-Петербург и ЛО</button>
+  <header class="hv-header" data-header data-wp-block="core/template-part-header">
+    <div class="hv-wrap hv-header__inner">
+      <div class="hv-header__left">
+        <a href="index.html" class="hv-logo" aria-label="Lapin Cars — Выкуп авто">
+          <img src="assets/img/logo.png" alt="Lapin Cars">
+        </a>
+        <span class="hv-header__divider" aria-hidden="true"></span>
+        <div class="hv-city-pill" role="group" aria-label="Выбор города">
+          <button type="button" class="hv-city-pill__btn is-active" data-city-btn="msk" aria-pressed="true">Москва</button>
+          <button type="button" class="hv-city-pill__btn" data-city-btn="spb" aria-pressed="false">СПб</button>
+        </div>
       </div>
-      <div class="lc-topbar__meta">
-        <span><i class="lc-dot"></i><span data-city-eta>Выезд оценщика по МСК и МО — 30–60 мин</span></span>
-        <span data-city-address>г. Москва, Краснопресненская набережная, 12</span>
-      </div>
-    </div>
-  </div>
 
-  <header class="lc-header" data-wp-block="core/template-part-header">
-    <div class="lc-wrap lc-header__inner">
-      <a href="index.html" class="lc-logo" aria-label="Lapin Выкуп Авто">
-        <span class="lc-brand-mark">LV</span>
-        <span class="lc-brand-text">LAPIN ВЫКУП<small>Москва и Санкт-Петербург</small></span>
-      </a>
-      <nav class="lc-nav" aria-label="Основное меню"><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="kejsy.html" class="is-active">Выкупленные авто</a><a href="otzyvy.html">Отзывы</a><a href="blog.html">Блог</a><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a></nav>
-      <div class="lc-header__right">
-        <a href="tel:+78003025921" class="lc-phone" data-city-phone>8 (800) 302-59-21</a>
-        <a href="index.html#calc" class="lc-btn lc-btn--primary lc-btn--sm">Оценить авто</a>
-        <button type="button" class="lc-burger" data-burger aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav class="hv-nav" aria-label="Основное меню">
+        <a href="uslugi.html">Услуги</a>
+        <a href="kejsy.html" class="is-active" aria-current="page">Кейсы</a>
+        <a href="otzyvy.html">Отзывы</a>
+        <a href="blog.html">Блог</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+      </nav>
+
+      <div class="hv-header__right">
+        <a href="tel:+78003025921" class="hv-phone hv-num" data-city-phone>8 (800) 302-59-21</a>
+        <a href="#estimate" class="hv-btn hv-btn--primary hv-btn--sm hv-header__cta">Оценить авто</a>
+        <button type="button" class="hv-burger" data-burger aria-label="Открыть меню" aria-expanded="false">☰</button>
       </div>
     </div>
-    <nav class="lc-mobile-nav" data-mobile-nav aria-label="Мобильное меню">
-      <a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="kejsy.html" class="is-active">Выкупленные авто</a><a href="otzyvy.html">Отзывы</a><a href="blog.html">Блог</a><a href="o-kompanii.html">О компании</a><a href="kontakty.html">Контакты</a>
-      <div class="lc-mobile-nav__cta">
-        <a href="tel:+78003025921" class="lc-btn lc-btn--outline-light lc-btn--block" data-city-phone>8 (800) 302-59-21</a>
-        <a href="index.html#calc" class="lc-btn lc-btn--primary lc-btn--block">Оценить авто</a>
+
+    <nav class="hv-mobile-drawer" data-mobile-drawer aria-label="Мобильное меню">
+      <div class="hv-mobile-drawer__links">
+        <a href="uslugi.html">Услуги выкупа</a>
+        <a href="kejsy.html" class="is-active" aria-current="page">Выкупленные авто</a>
+        <a href="otzyvy.html">Отзывы клиентов</a>
+        <a href="blog.html">Блог</a>
+        <a href="o-kompanii.html">О компании</a>
+        <a href="kontakty.html">Контакты</a>
+      </div>
+      <div class="hv-mobile-drawer__actions">
+        <a href="tel:+78003025921" class="hv-btn hv-btn--ghost hv-btn--block hv-num" data-city-phone>8 (800) 302-59-21</a>
+        <a href="#estimate" class="hv-btn hv-btn--primary hv-btn--block">Оценить авто</a>
       </div>
     </nav>
   </header>
 
-  <nav class="lc-crumbs" aria-label="Хлебные крошки"><div class="lc-wrap"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Выкупленные авто</li></ol></div></nav>
-
   <main>
-    
-    <section class="lc-hero lc-hero--compact">
-      <div class="lc-wrap">
-        <h1>Выкупленные автомобили</h1>
-        <p class="lc-lead">Витрина сделок с ценами, пробегом и сроком оформления. На WordPress реализуется через отдельный тип записей (CPT «Кейсы выкупа») с фильтрацией по городу и категории.</p>
-      </div>
-    </section>
+    <section class="hv-inner-hero" data-wp-block="acf/cases-hero">
+      <div class="hv-wrap hv-inner-hero__wrap">
+        <nav class="hv-breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span class="hv-breadcrumbs__sep">/</span>
+          <span class="hv-breadcrumbs__current">Выкупленные автомобили</span>
+        </nav>
 
-    <section class="lc-section">
-      <div class="lc-wrap">
-        <div class="lc-note-bar"><strong>Демонстрационные примеры макета:</strong> суммы и описания ниже — шаблон карточек для согласования. Перед запуском сайта заполняются реальными сделками Lapin Cars.</div>
+        <div class="hv-inner-hero__eyebrow">Витрина сделок · МСК и СПб</div>
+        <h1 class="hv-inner-hero__title">Выкупленные автомобили</h1>
+        <p class="hv-inner-hero__lead">Примеры сделок с реальными параметрами, сроками оформления и суммами выплат. На WordPress реализуется через отдельный тип записей (CPT «Кейсы выкупа») с фильтрацией по городу и категории.</p>
 
-        <div class="lc-filters" data-filter-group="cases">
-          <button type="button" class="lc-filter-btn is-active" data-filter-val="all">Все сделки (6)</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="msk">Москва и МО</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="spb">Санкт-Петербург и ЛО</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="credit">Кредитные</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="dtp">После ДТП</button>
-          <button type="button" class="lc-filter-btn" data-filter-val="premium">Премиум</button>
-        </div>
-
-        <div class="lc-grid-3">
-          <article class="lc-case" data-filter-item="cases" data-tags="msk,premium">
-            <div class="lc-case__img"><img src="assets/img/car-x1.jpg" alt="BMW X1 2021"><span class="lc-case__badge">Москва · Срочный выкуп</span></div>
-            <div class="lc-case__body">
-              <h3>BMW X1 sDrive18i, 2021</h3>
-              <div class="lc-case__price">2 680 000 ₽</div>
-              <div class="lc-case__specs"><span>62 000 км</span><span>1 владелец</span><span>1,5 ч</span></div>
-              <p style="margin:0;font-size:14px;color:var(--text-2)">Осмотр в ЗАО Москвы, родной окрас. Перевод всей суммы на карту сразу после подписания ДКП.</p>
-            </div>
-          </article>
-          <article class="lc-case" data-filter-item="cases" data-tags="spb,credit,premium">
-            <div class="lc-case__img"><img src="assets/img/car-cla.jpg" alt="Mercedes-Benz CLA 2020"><span class="lc-case__badge">СПб · Кредитный авто</span></div>
-            <div class="lc-case__body">
-              <h3>Mercedes-Benz CLA 200, 2020</h3>
-              <div class="lc-case__price">2 890 000 ₽</div>
-              <div class="lc-case__specs"><span>74 000 км</span><span>Залог банка</span><span>2,5 ч</span></div>
-              <p style="margin:0;font-size:14px;color:var(--text-2)">Закрыли остаток автокредита 1,1 млн ₽, разницу выдали в офисе ТЦ «Заневский каскад 1».</p>
-            </div>
-          </article>
-          <article class="lc-case" data-filter-item="cases" data-tags="spb,dtp">
-            <div class="lc-case__img"><img src="assets/img/car-tiguan.jpg" alt="Volkswagen Tiguan 2021"><span class="lc-case__badge">СПб · После ДТП</span></div>
-            <div class="lc-case__body">
-              <h3>Volkswagen Tiguan 1.4 TSI, 2021</h3>
-              <div class="lc-case__price">2 050 000 ₽</div>
-              <div class="lc-case__specs"><span>81 000 км</span><span>Крыло и фара</span><span>Эвакуатор 0 ₽</span></div>
-              <p style="margin:0;font-size:14px;color:var(--text-2)">Забрали эвакуатором из Кудрово в наш сервис на Ириновском. Расчёт наличными на месте.</p>
-            </div>
-          </article>
-          <article class="lc-case" data-filter-item="cases" data-tags="msk,premium">
-            <div class="lc-case__img"><img src="assets/img/car-gla.jpg" alt="Mercedes-Benz GLA 2022"><span class="lc-case__badge">Москва · Премиум</span></div>
-            <div class="lc-case__body">
-              <h3>Mercedes-Benz GLA 200, 2022</h3>
-              <div class="lc-case__price">3 540 000 ₽</div>
-              <div class="lc-case__specs"><span>38 000 км</span><span>Отличное</span><span>1 час</span></div>
-              <p style="margin:0;font-size:14px;color:var(--text-2)">Срочная продажа перед переездом. Оформление в офисе на Краснопресненской набережной.</p>
-            </div>
-          </article>
-          <article class="lc-case" data-filter-item="cases" data-tags="spb">
-            <div class="lc-case__img"><img src="assets/img/car-318i.jpg" alt="BMW 318i 2020"><span class="lc-case__badge">СПб · Срочный выкуп</span></div>
-            <div class="lc-case__body">
-              <h3>BMW 318i, 2020</h3>
-              <div class="lc-case__price">2 920 000 ₽</div>
-              <div class="lc-case__specs"><span>69 000 км</span><span>Оригинал ПТС</span><span>1,5 ч</span></div>
-              <p style="margin:0;font-size:14px;color:var(--text-2)">Выезд оценщика в Приморский район СПб. Цена не изменилась после диагностики на месте.</p>
-            </div>
-          </article>
-          <article class="lc-case" data-filter-item="cases" data-tags="msk,credit">
-            <div class="lc-case__img"><img src="assets/img/car-q2.jpg" alt="Audi Q2 2021"><span class="lc-case__badge">МО · Кредитный авто</span></div>
-            <div class="lc-case__body">
-              <h3>Audi Q2 35 TFSI, 2021</h3>
-              <div class="lc-case__price">2 410 000 ₽</div>
-              <div class="lc-case__specs"><span>54 000 км</span><span>Кредит</span><span>3 часа</span></div>
-              <p style="margin:0;font-size:14px;color:var(--text-2)">Выезд в Одинцово, погашение залога в банке и выплата остатка на счёт собственника.</p>
-            </div>
-          </article>
+        <div class="hv-note">
+          <strong>Демонстрационные примеры макета:</strong> суммы и описания ниже — шаблон карточек для согласования. Перед запуском сайта заполняются реальными сделками Lapin Cars.
         </div>
       </div>
     </section>
-  
+
+    <section class="hv-section hv-section--tone-mid hv-reveal" data-wp-block="acf/cases-grid">
+      <div class="hv-wrap">
+        <div class="hv-filters" data-filter-group="cases" role="group" aria-label="Фильтр кейсов">
+          <button type="button" class="hv-filter-btn is-active" data-filter-btn="all">Все сделки (6)</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="msk">Москва и МО</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="spb">Санкт-Петербург и ЛО</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="credit">Кредитные</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="dtp">После ДТП</button>
+          <button type="button" class="hv-filter-btn" data-filter-btn="premium">Премиум</button>
+        </div>
+
+        <div class="hv-grid-3" data-filter-target="cases">
+          <article class="hv-case-card" data-filter-item data-tags="msk,urgent">
+            <div class="hv-case-card__media">
+              <img src="assets/img/car-x1.jpg" alt="BMW X1 sDrive18i, 2021" loading="lazy">
+              <span class="hv-case-card__badge">Москва · Срочный выкуп</span>
+            </div>
+            <div class="hv-case-card__body">
+              <h3 class="hv-case-card__title">BMW X1 sDrive18i, 2021</h3>
+              <div class="hv-case-card__price hv-num">2 680 000 ₽</div>
+              <div class="hv-case-card__specs">
+                <span>62 000 км</span>
+                <span>1 владелец</span>
+                <span>1,5 ч</span>
+              </div>
+              <p class="hv-case-card__desc">Осмотр в ЗАО Москвы, родной окрас. Перевод всей суммы на карту сразу после подписания ДКП.</p>
+            </div>
+          </article>
+
+          <article class="hv-case-card" data-filter-item data-tags="spb,credit">
+            <div class="hv-case-card__media">
+              <img src="assets/img/car-cla.jpg" alt="Mercedes-Benz CLA 200, 2020" loading="lazy">
+              <span class="hv-case-card__badge">СПб · Кредитный авто</span>
+            </div>
+            <div class="hv-case-card__body">
+              <h3 class="hv-case-card__title">Mercedes-Benz CLA 200, 2020</h3>
+              <div class="hv-case-card__price hv-num">2 890 000 ₽</div>
+              <div class="hv-case-card__specs">
+                <span>74 000 км</span>
+                <span>Залог банка</span>
+                <span>2,5 ч</span>
+              </div>
+              <p class="hv-case-card__desc">Закрыли остаток автокредита 1,1 млн ₽, разницу выдали в офисе ТЦ «Заневский каскад 1».</p>
+            </div>
+          </article>
+
+          <article class="hv-case-card" data-filter-item data-tags="spb,dtp">
+            <div class="hv-case-card__media">
+              <img src="assets/img/car-tiguan.jpg" alt="Volkswagen Tiguan 1.4 TSI, 2021" loading="lazy">
+              <span class="hv-case-card__badge">СПб · После ДТП</span>
+            </div>
+            <div class="hv-case-card__body">
+              <h3 class="hv-case-card__title">Volkswagen Tiguan 1.4 TSI, 2021</h3>
+              <div class="hv-case-card__price hv-num">2 050 000 ₽</div>
+              <div class="hv-case-card__specs">
+                <span>81 000 км</span>
+                <span>Крыло и фара</span>
+                <span>Эвакуатор 0 ₽</span>
+              </div>
+              <p class="hv-case-card__desc">Забрали эвакуатором из Кудрово в наш сервис на Ириновском. Расчёт наличными на месте.</p>
+            </div>
+          </article>
+
+          <article class="hv-case-card" data-filter-item data-tags="msk,premium">
+            <div class="hv-case-card__media">
+              <img src="assets/img/car-gla.jpg" alt="Mercedes-Benz GLA 200, 2022" loading="lazy">
+              <span class="hv-case-card__badge">Москва · Премиум</span>
+            </div>
+            <div class="hv-case-card__body">
+              <h3 class="hv-case-card__title">Mercedes-Benz GLA 200, 2022</h3>
+              <div class="hv-case-card__price hv-num">3 540 000 ₽</div>
+              <div class="hv-case-card__specs">
+                <span>38 000 км</span>
+                <span>Отличное</span>
+                <span>1 час</span>
+              </div>
+              <p class="hv-case-card__desc">Срочная продажа перед переездом. Оформление в офисе на Краснопресненской набережной.</p>
+            </div>
+          </article>
+
+          <article class="hv-case-card" data-filter-item data-tags="spb,urgent">
+            <div class="hv-case-card__media">
+              <img src="assets/img/car-318i.jpg" alt="BMW 318i, 2020" loading="lazy">
+              <span class="hv-case-card__badge">СПб · Срочный выкуп</span>
+            </div>
+            <div class="hv-case-card__body">
+              <h3 class="hv-case-card__title">BMW 318i, 2020</h3>
+              <div class="hv-case-card__price hv-num">2 920 000 ₽</div>
+              <div class="hv-case-card__specs">
+                <span>69 000 км</span>
+                <span>Оригинал ПТС</span>
+                <span>1,5 ч</span>
+              </div>
+              <p class="hv-case-card__desc">Выезд оценщика в Приморский район СПб. Цена не изменилась после диагностики на месте.</p>
+            </div>
+          </article>
+
+          <article class="hv-case-card" data-filter-item data-tags="msk,credit">
+            <div class="hv-case-card__media">
+              <img src="assets/img/car-q2.jpg" alt="Audi Q2 35 TFSI, 2021" loading="lazy">
+              <span class="hv-case-card__badge">МО · Кредитный авто</span>
+            </div>
+            <div class="hv-case-card__body">
+              <h3 class="hv-case-card__title">Audi Q2 35 TFSI, 2021</h3>
+              <div class="hv-case-card__price hv-num">2 410 000 ₽</div>
+              <div class="hv-case-card__specs">
+                <span>54 000 км</span>
+                <span>Кредит</span>
+                <span>3 часа</span>
+              </div>
+              <p class="hv-case-card__desc">Выезд в Одинцово, погашение залога в банке и выплата остатка на счёт собственника.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="hv-section hv-section--tone-elevated hv-reveal" id="estimate" data-wp-block="acf/cases-cta">
+      <div class="hv-wrap">
+        <div class="hv-cta-band">
+          <div>
+            <span class="hv-sec-kicker">Хотите продать похожий автомобиль?</span>
+            <h2 class="hv-sec-title" style="margin-bottom:10px">Рассчитаем цену выкупа за 5 минут</h2>
+            <p class="hv-sec-sub" style="margin:0">Оставьте модель и телефон — оценщик назовёт реальную вилку и приедет в любой район в <span data-city-prep>Москве и МО</span>.</p>
+          </div>
+          <div class="hv-form-panel">
+            <form class="hv-form-stack" data-inner-form>
+              <input type="text" class="hv-input" name="car" placeholder="Марка, модель и год" required aria-label="Марка, модель и год">
+              <input type="tel" class="hv-input hv-num" name="phone" placeholder="+7 (___) ___-__-__" required aria-label="Телефон">
+              <button type="submit" class="hv-btn hv-btn--primary hv-btn--block">Узнать цену выкупа →</button>
+            </form>
+            <div class="hv-form-msg" data-form-msg role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="lc-footer" data-wp-block="core/template-part-footer">
-    <div class="lc-wrap">
-      <div class="lc-footer__grid">
+  <footer class="hv-footer" data-wp-block="core/template-part-footer">
+    <div class="hv-wrap">
+      <div class="hv-footer__grid">
         <div>
-          <a href="index.html" class="lc-logo" style="margin-bottom:14px">
+          <a href="index.html" class="hv-logo" style="margin-bottom:14px">
             <img src="assets/img/logo.png" alt="Lapin Cars">
           </a>
-          <p style="font-size:14px;color:#a3a3ab;margin:0 0 12px">Покупаем автомобили в собственный автосалон в Москве, Московской области, Санкт-Петербурге и Ленобласти. Оформление по ДКП и выплата в день обращения.</p>
-          <p style="font-size:13px;color:#a3a3ab;margin:0">
+          <p style="font-size:13.5px;color:var(--text-muted);margin:0 0 12px">Срочный выкуп автомобилей в Москве, МО, Санкт-Петербурге и Ленобласти. Оформление по ДКП и выплата в день обращения.</p>
+          <p style="font-size:12.5px;color:var(--text-dim);margin:0">
             ООО «АВТОТЕХЦЕНТР ИРИНОВСКИЙ»<br>
             ИНН 7801328928 · КПП 784201001 · ОГРН 1177847087330
           </p>
@@ -151,10 +253,10 @@
           <h4>Услуги выкупа</h4>
           <ul>
             <li><a href="usluga-srochnyj-vykup.html">Срочный выкуп авто</a></li>
-            <li><a href="uslugi.html#dtp">Битые и после ДТП</a></li>
             <li><a href="uslugi.html#credit">Кредитные и залоговые</a></li>
+            <li><a href="uslugi.html#dtp">Битые и после ДТП</a></li>
             <li><a href="uslugi.html#premium">Премиум-автомобили</a></li>
-            <li><a href="uslugi.html#commercial">Выкуп у юрлиц и лизинг</a></li>
+            <li><a href="uslugi.html#commercial">Юрлица и лизинг</a></li>
           </ul>
         </div>
         <div>
@@ -168,24 +270,24 @@
           </ul>
         </div>
         <div>
-          <h4>Офисы и связь</h4>
+          <h4>Связь</h4>
           <ul>
-            <li><strong style="color:#fff">Москва:</strong> Краснопресненская наб., 12</li>
-            <li><strong style="color:#fff">СПб:</strong> Заневский пр., 72 к1, ТЦ «Заневский каскад 1», оф. 3-01</li>
-            <li><strong style="color:#fff">Мастерская СПб:</strong> Ириновский пр., 14 к1, лит. Б</li>
-            <li><a href="tel:+78003025921" style="color:#f5921e;font-weight:600">8 (800) 302-59-21</a> (федеральный)</li>
-            <li><a href="tel:+78126401888" style="color:#f5921e;font-weight:600">+7 (812) 640-18-88</a> (СПб)</li>
+            <li><a href="tel:+78003025921" class="hv-num" style="color:var(--accent);font-weight:700">8 (800) 302-59-21</a> (МСК / РФ)</li>
+            <li><a href="tel:+78126401888" class="hv-num" style="color:var(--accent);font-weight:700">+7 (812) 640-18-88</a> (СПб)</li>
             <li><a href="https://t.me/Lapin_Cars_Club" target="_blank" rel="noopener">Telegram: @Lapin_Cars_Club</a></li>
+            <li><a href="o-kompanii.html#docs">Образец ДКП и реквизиты</a></li>
           </ul>
         </div>
       </div>
-      <div class="lc-footer__bottom">
+
+      <div class="hv-footer__bottom">
         <span>© 2014–2026 Lapin Cars · ООО «АВТОТЕХЦЕНТР ИРИНОВСКИЙ»</span>
-        <span>Макет сайта выкупа авто (WordPress-ready) · <a href="o-kompanii.html#docs" style="color:#f5921e">Реквизиты и ДКП</a></span>
+        <span>Макет v2 (Dark Theme · WordPress-ready)</span>
       </div>
     </div>
   </footer>
 
-  <script src="assets/app.js"></script>
+  <script src="assets/home-v2.js?v=bmw13"></script>
+  <script src="assets/inner-v2.js?v=bmw13"></script>
 </body>
 </html>
