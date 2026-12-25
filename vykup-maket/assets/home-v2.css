@@ -345,11 +345,6 @@ button, input {
   transform: none;
   animation: none;
   background: #0b0c0f;
-  opacity: 0;
-}
-
-/* Показываем видео только когда постер целиком декодирован или есть первый кадр — без «прорисовки сверху вниз» */
-.hv-hero__slide--video video.is-ready {
   opacity: 1;
 }
 
@@ -2178,5 +2173,76 @@ button, input {
   .hv-hero__controls {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
+  }
+}
+
+
+/* Мобильный hero: форма быстрой оценки целиком в первом экране 390×844 */
+@media (max-width: 768px) {
+  .hv-hero {
+    padding: 0 0 10px;
+  }
+  .hv-hero__content {
+    gap: 10px;
+    padding-top: 2px;
+  }
+  .hv-hero__eyebrow {
+    margin-bottom: 6px;
+    font-size: 11px;
+  }
+  .hv-hero__title {
+    font-size: clamp(24px, 6.5vw, 30px);
+    line-height: 1.12;
+    margin-bottom: 8px;
+  }
+  .hv-hero__lead {
+    font-size: 13.5px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+  .hv-hero__meta-row {
+    gap: 8px 12px;
+  }
+  .hv-video-trigger {
+    padding: 5px 12px 5px 5px;
+    gap: 8px;
+    font-size: 12.5px;
+  }
+  .hv-video-trigger__icon {
+    width: 28px;
+    height: 28px;
+  }
+  .hv-hero__kpis {
+    gap: 6px 12px;
+    font-size: 12px;
+  }
+  .hv-hero__controls {
+    gap: 10px;
+  }
+  .hv-slide-tab {
+    padding: 4px 0 0;
+  }
+  .hv-express {
+    padding: 12px;
+  }
+  .hv-express__form {
+    grid-template-columns: minmax(0, 1fr) 96px;
+    gap: 8px;
+  }
+  .hv-express__form input[name="phone"],
+  .hv-express__submit {
+    grid-column: 1 / -1;
+  }
+  .hv-express .hv-input,
+  .hv-express__submit {
+    height: 44px;
+  }
+  .hv-express__submit {
+    width: 100%;
+  }
+  .hv-express__foot {
+    padding: 8px 2px 0;
+    font-size: 11.5px;
+    line-height: 1.35;
   }
 }
