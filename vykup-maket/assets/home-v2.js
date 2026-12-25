@@ -180,9 +180,16 @@
     slideEls.forEach((el, i) => {
       el.classList.toggle('is-active', i === activeSlide);
       const vid = el.querySelector('video');
-      if (vid && vid.dataset.videoSrc && i === activeSlide) {
-        if (!vid.src) vid.src = vid.dataset.videoSrc;
-        vid.play().catch(() => {});
+      if (!vid) return;
+      if (i === activeSlide) {
+        if (!vid.getAttribute('src') && vid.dataset.videoSrc) vid.src = vid.dataset.videoSrc;
+        if (vid.getAttribute('src')) {
+          vid.muted = true;
+          const p = vid.play();
+          if (p && p.catch) p.catch(() => {});
+        }
+      } else if (vid.getAttribute('src') && !vid.paused) {
+        vid.pause();
       }
     });
     tabEls.forEach((tab, i) => {
