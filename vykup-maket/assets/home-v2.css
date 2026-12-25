@@ -357,6 +357,23 @@ button, input {
   opacity: 1;
 }
 
+/* На широких десктопах (1440, 1920+) видео 16:9 вписывается по высоте полностью без вертикального кропа и мягко уходит в тёмный фон слева */
+@media (min-width: 769px) {
+  .hv-hero__slide--video video {
+    left: auto;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: right center;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 18%, #000 100%);
+  }
+}
+
 .hv-hero__slide video:not([src]) {
   display: none;
 }
