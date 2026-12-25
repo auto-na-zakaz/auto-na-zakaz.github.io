@@ -2204,10 +2204,17 @@ button, input {
 }
 
 
-/* Мобильный hero: форма быстрой оценки целиком в первом экране 390×844 */
+/* Мобильный hero: видео начинается ровно под плотной шапкой (без полоски поверх кадра), форма целиком в первом экране 390×844 */
 @media (max-width: 768px) {
+  .hv-header {
+    background: #0b0c0f;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
   .hv-hero {
-    padding: 0 0 10px;
+    padding: 64px 0 10px;
+  }
+  .hv-hero__vignette {
+    top: 64px;
   }
   .hv-hero__content {
     gap: 10px;
