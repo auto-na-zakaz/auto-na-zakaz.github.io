@@ -622,15 +622,21 @@
       // v1.7: плашки и состояния
       '.as24-badge{position:absolute;top:12px;left:12px;z-index:5;padding:6px 12px;border-radius:3px;' +
         'font:600 13px/1.2 TildaSans,Arial,sans-serif;color:#fff;pointer-events:none;letter-spacing:.2px}' +
-      '.as24-badge_sold{background:rgba(22,22,24,.88);border-left:4px solid #044ef4}' +
-      '.as24-badge_down{background:#044ef4}' +
+      '.as24-badge_sold{background:rgba(22,22,24,.88);border-left:4px solid #f5921e}' +
+      '.as24-badge_down{background:#f5921e}' +
       '.as24-badge-host{position:relative}' +
       '.as24-sold .t-store__card__bgimg,.as24-sold .t-slds__bgimg,.as24-sold .js-product-img{filter:grayscale(.75);opacity:.7}' +
       '.as24-sold .js-product-price,.as24-sold .t-store__card__price-currency,.as24-sold .t-store__prod-popup__price-currency{opacity:.45}' +
       '.as24-sold .' + CLS_LABEL + '{opacity:1;font-weight:600;color:#c62828}' +
       '.as24-was{display:block;margin:4px 0 0;font-size:13px;line-height:1.35;font-weight:400}' +
       '.as24-was s{opacity:.55;display:block}' +
-      '.as24-was span{color:#044ef4;display:block}';
+      '.as24-was span{color:#f5921e;display:block}' +
+      // Проданные карточки каталога — в конец текущей выдачи. Сетка .t-store__card-list — flex;
+      // разделители .t-clear между рядами не вставляются, пока задан вертикальный отступ.
+      // order не меняет DOM, поэтому MutationObserver не зацикливается, а относительный
+      // порядок внутри активных и внутри проданных сохраняется (одинаковый order стабилен).
+      '.js-store-grid-cont .t-store__card-list > .t-store__card.as24-sold{order:1}' +
+      '.js-store-grid-cont .t-store__card-list::after{order:2}';
     head.appendChild(st);
   }
 
