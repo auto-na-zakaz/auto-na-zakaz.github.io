@@ -327,6 +327,15 @@ button, input {
   opacity: 1;
 }
 
+/* Десктоп: медиа-слой hero начинается ниже шапки, чтобы шапка (телефон, «Оценить авто») не перекрывала вывеску LAPIN CARS */
+@media (min-width: 769px) {
+  .hv-hero__slides {
+    top: var(--header-h, 72px);
+    height: calc(100% - var(--header-h, 72px));
+    background: #0b0c0f;
+  }
+}
+
 .hv-hero__slide img,
 .hv-hero__slide video {
   position: absolute;

@@ -184,7 +184,7 @@
           const p = vid.play();
           if (p && p.catch) p.catch(() => {});
         }
-      } else if (vid.getAttribute('src') && !vid.paused) {
+      } else if (vid.getAttribute('src')) {
         vid.pause();
       }
     });
@@ -199,6 +199,14 @@
     clearInterval(slideTimer);
     slideTimer = setInterval(() => setHeroSlide(activeSlide + 1), 7000);
   }
+
+  slideEls.forEach((el, i) => {
+    const vid = el.querySelector('video');
+    if (!vid) return;
+    vid.addEventListener('play', () => {
+      if (i !== activeSlide) vid.pause();
+    });
+  });
 
   tabEls.forEach((tab, i) => {
     tab.addEventListener('click', () => setHeroSlide(i));
